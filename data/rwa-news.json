@@ -1,11 +1,20 @@
 {
-  "generated": "2026-11-28T15:10:12.031Z",
-  "generatedLabel": "28 Nov 2026",
-  "count": 9,
+  "generated": "2026-11-29T15:12:24.762Z",
+  "generatedLabel": "29 Nov 2026",
+  "count": 8,
   "items": [
     {
-      "brief": "Brazil's stock exchange pushes stablecoin launch back to 2027",
-      "why": "Delayed real-backed stablecoin shows tokenized cash infrastructure timelines slipping.",
+      "brief": "WLFI hits record low as project props up loan; USD1 briefly depegs",
+      "why": "Shows risks to token and stablecoin backing tied to a protocol's own lending.",
+      "category": "Stablecoin",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+      "date": "2026-11-28",
+      "dateLabel": "28 Nov 2026"
+    },
+    {
+      "brief": "Brazil's stock exchange delays stablecoin launch to 2027",
+      "why": "Shows timeline for a major exchange issuing a real-backed stablecoin with banks.",
       "category": "Stablecoin",
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/news/brazil-b3-stablecoin-tokenization-launch-2027?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
@@ -14,7 +23,7 @@
     },
     {
       "brief": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-      "why": "Incoming ECB leadership's stance could shape EU tokenization and stablecoin rules.",
+      "why": "Central bank stance shapes tokenized deposit rules versus private stablecoins.",
       "category": "Tokenization",
       "source": "CoinDesk",
       "url": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
@@ -23,7 +32,7 @@
     },
     {
       "brief": "Injective asks SEC to allow order books for tokenized stock trading",
-      "why": "Pushes regulator to broaden which blockchain systems can trade tokenized stocks.",
+      "why": "Pushes regulator to widen tokenized stock trading to order-book systems.",
       "category": "Tokenization",
       "source": "CoinDesk",
       "url": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading",
@@ -31,8 +40,8 @@
       "dateLabel": "27 Nov 2026"
     },
     {
-      "brief": "Brazil's stock exchange teams with major banks for real-pegged stablecoin",
-      "why": "Exchange-issued tokenized cash could underpin onchain settlement in Brazil.",
+      "brief": "Brazil's stock exchange teams with banks on real-pegged stablecoin",
+      "why": "Exchange-issued, real-backed token shows institutional stablecoin issuance.",
       "category": "Stablecoin",
       "source": "CoinDesk",
       "url": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin",
@@ -40,8 +49,8 @@
       "dateLabel": "27 Nov 2026"
     },
     {
-      "brief": "Bank of Japan official: stablecoins need reserve rules for 'singleness of money'",
-      "why": "Central bank signals reserve safeguards for stablecoins and tokenized deposits.",
+      "brief": "Bank of Japan: stablecoins need reserve rules to preserve 'singleness of money'",
+      "why": "Central bank warns tokenized deposits and stablecoins need safeguards vs fragmentation.",
       "category": "Stablecoin",
       "source": "The Block",
       "url": "https://www.theblock.co/news/regulation/2026-11-27-bank-of-japan-official-says-stablecoins-need-reserve-rules-to-preserve-singleness-of-money-447059",
@@ -49,8 +58,8 @@
       "dateLabel": "27 Nov 2026"
     },
     {
-      "brief": "Tether can freeze stolen crypto in minutes; recovery can take years",
-      "why": "Shows limits of tokenized asset freezing versus actual restitution for holders.",
+      "brief": "Tether can freeze stolen crypto fast, but recovery can take years",
+      "why": "Highlights friction and fees in stablecoin freeze and recovery for tokenized assets.",
       "category": "Stablecoin",
       "source": "CoinDesk",
       "url": "https://www.coindesk.com/business/2026/11/27/tether-can-freeze-stolen-crypto-in-minutes-getting-it-back-can-take-years",
@@ -58,31 +67,13 @@
       "dateLabel": "27 Nov 2026"
     },
     {
-      "brief": "Ripple's lending plan nears use of XRP Ledger's $800 million in stablecoins",
-      "why": "Shows stablecoin liquidity on a ledger being tied to a lending system.",
+      "brief": "Ripple lending plan nears XRP Ledger's $800M in stablecoins",
+      "why": "Shows tokenized lending vaults drawing on stablecoin liquidity on a ledger.",
       "category": "Stablecoin",
       "source": "CoinDesk",
       "url": "https://www.coindesk.com/markets/2026/11/27/ripple-s-lending-plan-moves-closer-to-tapping-xrp-ledger-s-usd950-million-in-stablecoins",
       "date": "2026-11-27",
       "dateLabel": "27 Nov 2026"
-    },
-    {
-      "brief": "EU banking regulator concerned about DeFi impact on investors and stablecoins",
-      "why": "EBA scrutiny of DeFi could affect MiCA-regulated stablecoin oversight.",
-      "category": "Stablecoin",
-      "source": "Ledger Insights",
-      "url": "https://www.ledgerinsights.com/eu-banking-regulator-concerned-about-impact-of-defi-on-investors-stablecoins/",
-      "date": "2026-11-26",
-      "dateLabel": "26 Nov 2026"
-    },
-    {
-      "brief": "Nasdaq exec pushes for common EU rules on tokenized securities",
-      "why": "Exchange advocacy and DLT license point toward regulated tokenized securities in EU.",
-      "category": "Tokenization",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/nasdaq-exec-eu-wide-legal-framework-tokenized-securities?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
-      "date": "2026-11-26",
-      "dateLabel": "26 Nov 2026"
     }
   ],
   "feedsOk": [
