@@ -1,79 +1,43 @@
 {
-  "generated": "2026-11-29T15:12:24.762Z",
-  "generatedLabel": "29 Nov 2026",
-  "count": 8,
+  "generated": "2026-11-30T18:32:48.916Z",
+  "generatedLabel": "30 Nov 2026",
+  "count": 4,
   "items": [
     {
-      "brief": "WLFI hits record low as project props up loan; USD1 briefly depegs",
-      "why": "Shows risks to token and stablecoin backing tied to a protocol's own lending.",
+      "brief": "Stablecoins power daily payments across Latin America, often without users knowing",
+      "why": "Shows stablecoins becoming everyday finance infrastructure in a major region.",
+      "category": "Stablecoin",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing",
+      "date": "2026-11-30",
+      "dateLabel": "30 Nov 2026"
+    },
+    {
+      "brief": "Binance adds trading in over 1,000 Hong Kong-listed stocks and ETFs",
+      "why": "Brings tokenized bStocks with round-the-clock trading and conversion to underlying shares.",
+      "category": "RWA",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
+      "date": "2026-11-30",
+      "dateLabel": "30 Nov 2026"
+    },
+    {
+      "brief": "Ripple's lending system wins votes to bring interest payments to XRP Ledger",
+      "why": "Enables XRP and stablecoin holders to fund offchain-vetted business loans onchain.",
+      "category": "RWA",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
+      "date": "2026-11-30",
+      "dateLabel": "30 Nov 2026"
+    },
+    {
+      "brief": "WLFI hits record low as Trump-backed project props up loan on CTO co-founded protocol",
+      "why": "Shows token price and stablecoin depeg risks tied to protocol co-founded by its CTO.",
       "category": "Stablecoin",
       "source": "The Block",
       "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
       "date": "2026-11-28",
       "dateLabel": "28 Nov 2026"
-    },
-    {
-      "brief": "Brazil's stock exchange delays stablecoin launch to 2027",
-      "why": "Shows timeline for a major exchange issuing a real-backed stablecoin with banks.",
-      "category": "Stablecoin",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/brazil-b3-stablecoin-tokenization-launch-2027?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
-      "date": "2026-11-27",
-      "dateLabel": "27 Nov 2026"
-    },
-    {
-      "brief": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-      "why": "Central bank stance shapes tokenized deposit rules versus private stablecoins.",
-      "category": "Tokenization",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
-      "date": "2026-11-27",
-      "dateLabel": "27 Nov 2026"
-    },
-    {
-      "brief": "Injective asks SEC to allow order books for tokenized stock trading",
-      "why": "Pushes regulator to widen tokenized stock trading to order-book systems.",
-      "category": "Tokenization",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/11/27/injective-asks-sec-to-allow-order-books-for-tokenized-stock-trading",
-      "date": "2026-11-27",
-      "dateLabel": "27 Nov 2026"
-    },
-    {
-      "brief": "Brazil's stock exchange teams with banks on real-pegged stablecoin",
-      "why": "Exchange-issued, real-backed token shows institutional stablecoin issuance.",
-      "category": "Stablecoin",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/11/27/brazil-s-stock-exchange-teams-up-with-major-banks-to-launch-real-pegged-stablecoin",
-      "date": "2026-11-27",
-      "dateLabel": "27 Nov 2026"
-    },
-    {
-      "brief": "Bank of Japan: stablecoins need reserve rules to preserve 'singleness of money'",
-      "why": "Central bank warns tokenized deposits and stablecoins need safeguards vs fragmentation.",
-      "category": "Stablecoin",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-11-27-bank-of-japan-official-says-stablecoins-need-reserve-rules-to-preserve-singleness-of-money-447059",
-      "date": "2026-11-27",
-      "dateLabel": "27 Nov 2026"
-    },
-    {
-      "brief": "Tether can freeze stolen crypto fast, but recovery can take years",
-      "why": "Highlights friction and fees in stablecoin freeze and recovery for tokenized assets.",
-      "category": "Stablecoin",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/11/27/tether-can-freeze-stolen-crypto-in-minutes-getting-it-back-can-take-years",
-      "date": "2026-11-27",
-      "dateLabel": "27 Nov 2026"
-    },
-    {
-      "brief": "Ripple lending plan nears XRP Ledger's $800M in stablecoins",
-      "why": "Shows tokenized lending vaults drawing on stablecoin liquidity on a ledger.",
-      "category": "Stablecoin",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/11/27/ripple-s-lending-plan-moves-closer-to-tapping-xrp-ledger-s-usd950-million-in-stablecoins",
-      "date": "2026-11-27",
-      "dateLabel": "27 Nov 2026"
     }
   ],
   "feedsOk": [
