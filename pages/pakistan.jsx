@@ -57,18 +57,18 @@ const BODY_HTML = `<!-- NAV -->
     <div class="country-flag">🇵🇰</div>
     <div class="country-info">
       <h3>The Strategy in One Paragraph</h3>
-      <p>Pakistan's digital-asset build-out runs on five layers: USD1/DeFi rails (World Liberty Financial MOU), sovereign bond tokenization (Binance MOU, up to $2B), real-estate and commercial assets (DAMAC/Punjab), agricultural commodities — and beneath them all, <strong></strong>, a wholly government-owned custodian incorporated October 2025 under the SOE Act 2023. <a href="/#pakistan" style="color:var(--gold);">See the full five-layer architecture on the home codex →</a></p>
+      <p>Pakistan's digital-asset build-out runs on four layers: USD1/DeFi rails (World Liberty Financial MOU), sovereign bond tokenization (Binance MOU, up to $2B), real-estate and commercial assets (DAMAC/Punjab), and agricultural commodities. All four are announcement-stage MOUs and pilots. <a href="/#pakistan" style="color:var(--gold);">See the full architecture on the home codex →</a></p>
     </div>
   </div>
 
   <div class="two-col">
     <div class="info-block">
       <h4>Why Custody Is the Story</h4>
-      <p>Every MOU in Pakistan's strategy answers "what gets tokenized and with whom. In digital assets, custody is not back-office plumbing: whoever controls the private keys controls the asset, full stop. A state that cannot custody keys safely cannot hold a Bitcoin reserve, issue tokenized bonds, or run digital currency rails. That is why the least glamorous entity in the stack is strategically the most important one.</p>
+      <p>Every MOU in Pakistan's strategy answers "what gets tokenized and with whom." None answered "who holds the keys." In digital assets, custody is not back-office plumbing: whoever controls the private keys controls the asset, full stop. A state that cannot custody keys safely cannot hold a Bitcoin reserve, issue tokenized bonds, or run digital currency rails.</p>
     </div>
     <div class="info-block">
       <h4>Reality Check — Kept Honest</h4>
-      <p>The Strategic Bitcoin Reserve remains announcement-stage: holdings are seized/forfeited assets in state custody, no funded balance sheet has been disclosed, and the State Bank of Pakistan maintains a publicly cautious line. Pakistan's 2026 story is infrastructure and governance, not yet accumulation. The scaffolding went up before the assets went in — which, for long-term credibility, is the right order.</p>
+      <p>The Strategic Bitcoin Reserve remains announcement-stage: holdings are seized/forfeited assets in state custody, no funded balance sheet has been disclosed, and the State Bank of Pakistan maintains a publicly cautious line. Pakistan's 2026 story is infrastructure and governance, not yet accumulation.</p>
     </div>
   </div>
 </section>
@@ -155,16 +155,10 @@ const BODY_HTML = `<!-- NAV -->
     <p>One companion idea is worth naming: a pre-agreed <strong>emergency freeze</strong> — the standing authority to halt everything the instant compromise is suspected. In a world where settlement cannot be reversed, the only safe response to genuine doubt is to stop first and verify second.</p>
   </div>
 
-  <div class="two-col" style="margin-top:10px;">
-    <div class="info-block">
-      <h4>Why Pakistan's Wrapper Is Unusual</h4>
-      <p> Most sovereign Bitcoin experiments (El Salvador, Bhutan) built the asset position first and improvised governance afterward. Pakistan has the governance statute in place before the balance sheet exists — for institutional observers, the single most credible feature of the strategy. <a href="/#pakistan" style="color:var(--gold);">Full governance-wrapper analysis →</a></p>
-    </div>
-    <div class="info-block">
+  <div class="info-block" style="margin-top:10px;">
       <h4>The Biggest Risks — Named Plainly</h4>
       <p>For any sovereign custodian, the two risks that dwarf all others are <strong>custody failure</strong> (lost or stolen keys — irreversible by nature) and <strong>governance ambiguity</strong> (unclear regulatory lanes between the central bank and the virtual-asset regulator). The mitigations are exactly the disciplines on this page: cold storage, multi-sig with key-ceremony governance, independent audits — and a clear regulatory lane agreed before scaling, not discovered during a crisis.</p>
     </div>
-  </div>
 </section>
 
 <div class="divider"></div>
@@ -578,7 +572,7 @@ export default function Pakistan() {
             </div>
 
             <div className="quick-asks">
-map((q, i) => (
+              {['What is proof of reserves?', 'What is a key ceremony?', 'What are tokenized sukuk?'].map((q, i) => (
                 <button key={i} className="qa-btn" onClick={() => sendMessage(q)}>{q}</button>
               ))}
             </div>

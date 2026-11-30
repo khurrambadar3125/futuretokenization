@@ -13,7 +13,7 @@
 dace90a Case Studies: add Zand Bank card (UAE digital bank + VARA custodian + AEDZ stablecoin), sourced with hedges
 dfdb1bf Pakistan: reframe custody section academic (principles not blueprint) + Czar corpus: Zand Bank institution facts
 54cb096 Pakistan Codex: /pakistan education page (sovereign custody, governance & risk appetite, audit/assurance, AML/CFT, tokenized sukuk, glossary) + Pakistan nav
-e8655c1 Pakistan: architecture + governance update (since withdrawn)
+e8655c1 Pakistan: architecture + governance update (since withdrawn, 30 Nov 2026)
 77d2db2 docs: comprehensive project handover (2026-07-22)
 ```
 
