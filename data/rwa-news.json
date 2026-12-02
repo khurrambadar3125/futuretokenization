@@ -1,43 +1,88 @@
 {
-  "generated": "2026-11-30T18:32:48.916Z",
-  "generatedLabel": "30 Nov 2026",
-  "count": 4,
+  "generated": "2026-12-02T01:25:51.218Z",
+  "generatedLabel": "02 Dec 2026",
+  "count": 9,
   "items": [
     {
-      "brief": "Stablecoins power daily payments across Latin America, often without users knowing",
-      "why": "Shows stablecoins becoming everyday finance infrastructure in a major region.",
+      "brief": "Hong Kong launches CMU Digital Asset Platform for tokenized bonds",
+      "why": "Shows government-backed infrastructure for tokenized debt securities and cash-token settlement.",
+      "category": "RWA",
+      "source": "DL News",
+      "url": "https://www.dlnews.com/articles/markets/hong-kong-launches-digital-asset-platform-for-debt-securities/",
+      "date": "2026-12-01",
+      "dateLabel": "01 Dec 2026"
+    },
+    {
+      "brief": "Uphold acquires DLT Finance to expand tokenized securities in Europe",
+      "why": "Signals consolidation of regulated MiFID and MiCA licensing for tokenized securities.",
+      "category": "Tokenization",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-12-01-uphold-acquires-dlt-finance-tokenized-securities-europe-448261",
+      "date": "2026-12-01",
+      "dateLabel": "01 Dec 2026"
+    },
+    {
+      "brief": "Ripple's RLUSD stablecoin builds $280 million lead over USD1",
+      "why": "Stablecoin liquidity shifts matter for tokenized settlement and on-chain markets.",
       "category": "Stablecoin",
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing",
+      "url": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
+      "date": "2026-12-01",
+      "dateLabel": "01 Dec 2026"
+    },
+    {
+      "brief": "MoonPay's DFlow launches API to expand tokenized stock trading on Solana",
+      "why": "DFlow's equities API is coming to six Solana apps to add liquidity for tokenized stocks.",
+      "category": "Tokenization",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/web3/2026-12-01-moonpays-dflow-api-tokenized-stock-trading-solana-448231",
+      "date": "2026-12-01",
+      "dateLabel": "01 Dec 2026"
+    },
+    {
+      "brief": "Uphold buys DLT Finance for regulated tokenized securities in Europe",
+      "why": "Broadens regulated tokenized securities offering to banks and fintechs.",
+      "category": "Tokenization",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
+      "date": "2026-12-01",
+      "dateLabel": "01 Dec 2026"
+    },
+    {
+      "brief": "Netmarble and Kakao to build stablecoin payment ecosystem for games",
+      "why": "Stablecoins used for in-game payments link wallets to bank accounts.",
+      "category": "Stablecoin",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-12-01-netmarble-kakao-stablecoin-448201",
+      "date": "2026-12-01",
+      "dateLabel": "01 Dec 2026"
+    },
+    {
+      "brief": "HSBC RedCoin stablecoin surpasses 100,000 users in first month",
+      "why": "Bank-issued HKD stablecoin adoption shows tokenized payments traction.",
+      "category": "Stablecoin",
+      "source": "DL News",
+      "url": "https://www.dlnews.com/articles/markets/hsbc-redcoin-stablecoin-surpasses-100000-users-in-first-month/",
+      "date": "2026-11-30",
+      "dateLabel": "30 Nov 2026"
+    },
+    {
+      "brief": "XRP Ledger tokenized fund market grows over tenfold in a year, led by credit funds",
+      "why": "Signals rapid growth of tokenized funds on XRP Ledger, with Brazilian funds among the largest.",
+      "category": "RWA",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
       "date": "2026-11-30",
       "dateLabel": "30 Nov 2026"
     },
     {
       "brief": "Binance adds trading in over 1,000 Hong Kong-listed stocks and ETFs",
-      "why": "Brings tokenized bStocks with round-the-clock trading and conversion to underlying shares.",
+      "why": "Selected stocks offered as tokenized bStocks with round-the-clock trading.",
       "category": "RWA",
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
       "date": "2026-11-30",
       "dateLabel": "30 Nov 2026"
-    },
-    {
-      "brief": "Ripple's lending system wins votes to bring interest payments to XRP Ledger",
-      "why": "Enables XRP and stablecoin holders to fund offchain-vetted business loans onchain.",
-      "category": "RWA",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
-      "date": "2026-11-30",
-      "dateLabel": "30 Nov 2026"
-    },
-    {
-      "brief": "WLFI hits record low as Trump-backed project props up loan on CTO co-founded protocol",
-      "why": "Shows token price and stablecoin depeg risks tied to protocol co-founded by its CTO.",
-      "category": "Stablecoin",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
-      "date": "2026-11-28",
-      "dateLabel": "28 Nov 2026"
     }
   ],
   "feedsOk": [
