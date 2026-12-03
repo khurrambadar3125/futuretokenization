@@ -1,88 +1,97 @@
 {
-  "generated": "2026-12-02T01:25:51.218Z",
-  "generatedLabel": "02 Dec 2026",
-  "count": 9,
+  "generated": "2026-12-03T06:25:39.723Z",
+  "generatedLabel": "03 Dec 2026",
+  "count": 10,
   "items": [
     {
-      "brief": "Hong Kong launches CMU Digital Asset Platform for tokenized bonds",
-      "why": "Shows government-backed infrastructure for tokenized debt securities and cash-token settlement.",
+      "brief": "Alpaca wins FINRA approval to custody and clear tokenized stocks",
+      "why": "Clearing and custody approval lets brokers offer tokenized equities through a regulated intermediary.",
+      "category": "Tokenization",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-02-alpaca-finra-approval-custody-clear-tokenized-stocks-449510",
+      "date": "2026-12-02",
+      "dateLabel": "02 Dec 2026"
+    },
+    {
+      "brief": "Stablecoin supply flat while onchain payments rose 45%",
+      "why": "Payment flows, not supply, may be the harder metric allocators must assess before backing stablecoin growth.",
+      "category": "Stablecoin",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
+      "date": "2026-12-02",
+      "dateLabel": "02 Dec 2026"
+    },
+    {
+      "brief": "EBA: two-thirds of MiCA-licensed stablecoins inactive; USDC leads EU",
+      "why": "Concentration in one dollar token shapes Europe's regulated stablecoin market for issuers.",
+      "category": "Stablecoin",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
+      "date": "2026-12-02",
+      "dateLabel": "02 Dec 2026"
+    },
+    {
+      "brief": "Fifteen crypto firms still seeking US national bank charters",
+      "why": "Bank charters could let crypto firms issue stablecoins and custody assets under federal oversight.",
+      "category": "Stablecoin",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/news-analysis/2026/12/01/why-crypto-companies-are-rushing-to-get-national-bank-status",
+      "date": "2026-12-02",
+      "dateLabel": "02 Dec 2026"
+    },
+    {
+      "brief": "Alpaca wins FINRA approval, enabling tokenized stocks for brokers and fintechs",
+      "why": "Approval lets a firm holding $4B in tokenized equity backing handle digital securities directly.",
+      "category": "Tokenization",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs",
+      "date": "2026-12-02",
+      "dateLabel": "02 Dec 2026"
+    },
+    {
+      "brief": "USD1 administrator moves $28 million out of Binance hacker's wallet",
+      "why": "Controls bypassing wallet keys show how frozen stablecoins can be moved administratively.",
+      "category": "Stablecoin",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
+      "date": "2026-12-02",
+      "dateLabel": "02 Dec 2026"
+    },
+    {
+      "brief": "FDIC chair: insurance fund should not cover uninsured stablecoin-issuer bank failures",
+      "why": "Signals US bank-resolution rules could shape risk treatment for stablecoin issuers.",
+      "category": "Stablecoin",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003",
+      "date": "2026-12-02",
+      "dateLabel": "02 Dec 2026"
+    },
+    {
+      "brief": "AMC CEO Aron targets Robinhood in new SEC letter on tokenized stocks",
+      "why": "Disputes over tokenized equity listings test how tokenized shares are issued and traded.",
+      "category": "Tokenization",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992",
+      "date": "2026-12-02",
+      "dateLabel": "02 Dec 2026"
+    },
+    {
+      "brief": "OCC to examine World Liberty Financial's USD1 stablecoin after depegging",
+      "why": "Regulatory scrutiny of a stablecoin after depegging signals oversight of issuance and backing.",
+      "category": "Stablecoin",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986",
+      "date": "2026-12-02",
+      "dateLabel": "02 Dec 2026"
+    },
+    {
+      "brief": "Hong Kong launches digital asset platform for debt securities",
+      "why": "Platform supports tokenized bonds with round-the-clock settlement using cash tokens.",
       "category": "RWA",
       "source": "DL News",
       "url": "https://www.dlnews.com/articles/markets/hong-kong-launches-digital-asset-platform-for-debt-securities/",
       "date": "2026-12-01",
       "dateLabel": "01 Dec 2026"
-    },
-    {
-      "brief": "Uphold acquires DLT Finance to expand tokenized securities in Europe",
-      "why": "Signals consolidation of regulated MiFID and MiCA licensing for tokenized securities.",
-      "category": "Tokenization",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-01-uphold-acquires-dlt-finance-tokenized-securities-europe-448261",
-      "date": "2026-12-01",
-      "dateLabel": "01 Dec 2026"
-    },
-    {
-      "brief": "Ripple's RLUSD stablecoin builds $280 million lead over USD1",
-      "why": "Stablecoin liquidity shifts matter for tokenized settlement and on-chain markets.",
-      "category": "Stablecoin",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead",
-      "date": "2026-12-01",
-      "dateLabel": "01 Dec 2026"
-    },
-    {
-      "brief": "MoonPay's DFlow launches API to expand tokenized stock trading on Solana",
-      "why": "DFlow's equities API is coming to six Solana apps to add liquidity for tokenized stocks.",
-      "category": "Tokenization",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/web3/2026-12-01-moonpays-dflow-api-tokenized-stock-trading-solana-448231",
-      "date": "2026-12-01",
-      "dateLabel": "01 Dec 2026"
-    },
-    {
-      "brief": "Uphold buys DLT Finance for regulated tokenized securities in Europe",
-      "why": "Broadens regulated tokenized securities offering to banks and fintechs.",
-      "category": "Tokenization",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/01/uphold-buys-dlt-finance-to-expand-into-regulated-tokenized-securities-in-europe",
-      "date": "2026-12-01",
-      "dateLabel": "01 Dec 2026"
-    },
-    {
-      "brief": "Netmarble and Kakao to build stablecoin payment ecosystem for games",
-      "why": "Stablecoins used for in-game payments link wallets to bank accounts.",
-      "category": "Stablecoin",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-01-netmarble-kakao-stablecoin-448201",
-      "date": "2026-12-01",
-      "dateLabel": "01 Dec 2026"
-    },
-    {
-      "brief": "HSBC RedCoin stablecoin surpasses 100,000 users in first month",
-      "why": "Bank-issued HKD stablecoin adoption shows tokenized payments traction.",
-      "category": "Stablecoin",
-      "source": "DL News",
-      "url": "https://www.dlnews.com/articles/markets/hsbc-redcoin-stablecoin-surpasses-100000-users-in-first-month/",
-      "date": "2026-11-30",
-      "dateLabel": "30 Nov 2026"
-    },
-    {
-      "brief": "XRP Ledger tokenized fund market grows over tenfold in a year, led by credit funds",
-      "why": "Signals rapid growth of tokenized funds on XRP Ledger, with Brazilian funds among the largest.",
-      "category": "RWA",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
-      "date": "2026-11-30",
-      "dateLabel": "30 Nov 2026"
-    },
-    {
-      "brief": "Binance adds trading in over 1,000 Hong Kong-listed stocks and ETFs",
-      "why": "Selected stocks offered as tokenized bStocks with round-the-clock trading.",
-      "category": "RWA",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
-      "date": "2026-11-30",
-      "dateLabel": "30 Nov 2026"
     }
   ],
   "feedsOk": [
