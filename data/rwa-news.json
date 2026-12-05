@@ -1,34 +1,16 @@
 {
-  "generated": "2026-12-04T14:26:02.388Z",
-  "generatedLabel": "04 Dec 2026",
-  "count": 3,
+  "generated": "2026-12-05T15:17:15.215Z",
+  "generatedLabel": "05 Dec 2026",
+  "count": 1,
   "items": [
     {
-      "brief": "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
-      "why": "Signals possible federal rulemaking path for tokenized securities.",
-      "category": "Tokenization",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709",
-      "date": "2026-12-03",
-      "dateLabel": "03 Dec 2026"
-    },
-    {
-      "brief": "OKX-ICE joint venture opens round-the-clock trading of tokenized U.S. stocks",
-      "why": "Shows tokenized equities trading with one-for-one share backing.",
-      "category": "Tokenization",
-      "source": "The Block",
-      "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-03-tokenized-gold-keeps-adding-ounces-price-falls-448304",
-      "date": "2026-12-03",
-      "dateLabel": "03 Dec 2026"
-    },
-    {
-      "brief": "Wintermute joins Alpaca network to mint and redeem tokenized US equities 24/7",
-      "why": "Adds 24/7 minting and redemption for tokenized equity infrastructure.",
+      "brief": "Solana exec: memecoins had to walk so tokenized RWAs could run",
+      "why": "Claims memecoin trading showed Solana could support institutional-scale tokenized activity.",
       "category": "RWA",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-03-wintermute-joins-alpaca-network-to-mint-and-redeem-tokenized-us-equities-24-7-449634",
-      "date": "2026-12-03",
-      "dateLabel": "03 Dec 2026"
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-04",
+      "dateLabel": "04 Dec 2026"
     }
   ],
   "feedsOk": [
