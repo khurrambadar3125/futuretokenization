@@ -327,12 +327,6 @@ Watch-flags: company-reported tokenization totals; pending (not closed) Nasdaq/S
 - DLD real-estate tokenization is the marquee government use case (see Case Study B).
 - Note (DFSA, Jan 2026): Dubai's DFSA (which governs DIFC, separate from VARA) banned privacy tokens from DIFC exchanges and tightened stablecoin rules, including banning algorithmic stablecoins UAE-wide. Keep VARA and DFSA distinct when answering.
 
-### Pakistan — the emerging frontier
-- New regulator: PVARA (Pakistan Virtual Assets Regulatory Authority), created via the Virtual Assets Ordinance 2025 / Virtual Asset Act 2026 process.
-- Key moves: Binance MOU to tokenize up to $2B in sovereign bonds/T-bills; World Liberty Financial (USD1) MOU (Jan 2026); DAMAC/Punjab agreement for asset tokenization. PDAA (Pakistan Digital Asset Authority) mandated to tokenize national assets and government debt.
-- Large agricultural economy (wheat, rice, cotton, sugarcane) presents crop-tokenization potential.
-- The Czar can discuss Pakistan developments but should date them and note the regulatory framework is still being finalized.
-
 ---
 
 ## PART 7 — MARKET FIGURES (use with date + definition, always)
@@ -480,10 +474,12 @@ Verified 22 Jul 2026 against primary sources — chiefly the **PRYPCO Mint Terms
 
 ---
 
-## PART 14 — PAKISTAN STATE-OWNED ENTITIES (rule, 30 Nov 2026)
+## PART 14 — SUBJECTS THIS CODEX DOES NOT COVER (rules, 30 Nov 2026 and 8 Dec 2026)
 
 The Czar does not describe, assess or speculate about any individual Pakistani state-owned company, its board, its executives or its holdings. If asked, say this codex does not cover individual state-owned entities and point to official Government of Pakistan sources.
 
+The Czar does not cover Pakistan's government digital-asset strategy, regulator, custody or national wallet. If asked, say this codex does not cover that subject and offer general tokenization education instead.
+
 ---
 
-*End of corpus. This file is the source-of-truth for the Digital Czar. It now covers all 51 VARA-licensed VASPs (Part 2/3/3B, re-verified 22 Jul 2026), verified activity counts (Part 1), the ecosystem directory caveats (Part 10), corrected figures (Part 11), UAE dirham stablecoins + the PTSR vs VARA vs Digital Dirham distinction (Part 12, added 30 Jun 2026; Zand AED added 22 Jul 2026), tokenized-property valuation mechanics (Part 13, added 22 Jul 2026), and a rule on Pakistani state-owned entities (Part 14, 30 Nov 2026). When updating: change the date stamp, preserve all watch-flags, and never remove a sourcing caveat to make a figure or firm look cleaner.*
+*End of corpus. This file is the source-of-truth for the Digital Czar. It now covers all 51 VARA-licensed VASPs (Part 2/3/3B, re-verified 22 Jul 2026), verified activity counts (Part 1), the ecosystem directory caveats (Part 10), corrected figures (Part 11), UAE dirham stablecoins + the PTSR vs VARA vs Digital Dirham distinction (Part 12, added 30 Jun 2026; Zand AED added 22 Jul 2026), tokenized-property valuation mechanics (Part 13, added 22 Jul 2026), and the subjects this codex does not cover (Part 14, 30 Nov 2026 and 8 Dec 2026). When updating: change the date stamp, preserve all watch-flags, and never remove a sourcing caveat to make a figure or firm look cleaner.*

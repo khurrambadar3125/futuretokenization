@@ -3,6 +3,7 @@ import { useRef, useState, useEffect } from 'react';
 import { readFileSync } from 'fs';
 import path from 'path';
 import { LANGUAGES, T } from '../lib/translations';
+import { allowedSubject } from '../lib/content-deny.mjs';
 
 // Escape for safe injection into the dangerouslySetInnerHTML body (XSS guard).
 function escHtml(s) {
@@ -77,17 +78,6 @@ const BODY_HTML = `<!-- NAV -->
     <ul class="nav-links">
       <li><a href="#home" class="active">Home</a></li>
       <li>
-        <a href="/pakistan">Pakistan ▾</a>
-        <div class="dropdown">
-          <a href="/pakistan">Pakistan Codex</a>
-          <a href="/pakistan#pk-custody">Sovereign Custody</a>
-          <a href="/pakistan#pk-governance">Governance &amp; Risk</a>
-          <a href="/pakistan#pk-aml">AML / CFT</a>
-          <a href="/pakistan#pk-sukuk">Tokenized Sukuk</a>
-          <a href="/pakistan#pk-glossary">Glossary</a>
-        </div>
-      </li>
-      <li>
         <a href="/directory">VARA Directory ▾</a>
         <div class="dropdown">
           <a href="/directory">VARA-listed Providers</a>
@@ -136,7 +126,7 @@ const BODY_HTML = `<!-- NAV -->
       <li><a href="#case-studies">Case Studies</a></li>
       <li><a href="#players">Major Players</a></li>
       <li><a href="#monetary">Monetary System</a></li>
-      <li><a href="#pakistan">Emerging Markets</a></li>
+      <li><a href="#emerging-markets">Emerging Markets</a></li>
     </ul>
     <div class="nav-right">
       <button class="btn-ai" onclick="document.getElementById('chat-panel').classList.toggle('open')">⚡ Ask the Digital Czar</button>
@@ -312,7 +302,7 @@ const BODY_HTML = `<!-- NAV -->
     <div class="layer">
       <div class="layer-num">L7</div>
       <div class="layer-name">Regulatory & Compliance</div>
-      <div class="layer-detail">SEC (US), MiCA (EU), MAS (Singapore), VARA (UAE), HKMA (Hong Kong), FCA (UK), PVARA (Pakistan) — jurisdiction-specific frameworks governing issuance, trading, and custody of tokenized securities.</div>
+      <div class="layer-detail">SEC (US), MiCA (EU), MAS (Singapore), VARA (UAE), HKMA (Hong Kong), FCA (UK) — jurisdiction-specific frameworks governing issuance, trading, and custody of tokenized securities.</div>
       <div class="layer-badge"><span class="card-tag tag-red">Compliance</span></div>
     </div>
   </div>
@@ -365,7 +355,7 @@ const BODY_HTML = `<!-- NAV -->
       <div class="tl-dot"></div>
       <div class="tl-year">2026</div>
       <div class="tl-h">Mainstream Institutional Adoption</div>
-      <div class="tl-p">Tokenized RWA (ex-stablecoins) reaches roughly $19–31B by methodology. UAE, Singapore, and Pakistan lead emerging-market adoption. Cross-chain infrastructure matures; institutional pilots scale toward the BCG/Ripple $19T-by-2033 base case.</div>
+      <div class="tl-p">Tokenized RWA (ex-stablecoins) reaches roughly $19–31B by methodology. UAE and Singapore lead emerging-market adoption. Cross-chain infrastructure matures; institutional pilots scale toward the BCG/Ripple $19T-by-2033 base case.</div>
     </div>
   </div>
 
@@ -414,7 +404,7 @@ const BODY_HTML = `<!-- NAV -->
       <div class="card">
         <div class="card-icon">🌍</div>
         <div class="card-h">Catalyst 6 — Emerging Market Demand Is Explosive</div>
-        <div class="card-p">Pakistan tokenizing $2B in sovereign bonds. Punjab committing to RWA-backed FDI. UAE as the world's most active tokenization sandbox. Latin America using stablecoins for 71% of cross-border payments. The demand is not coming only from Wall Street — it is coming from the 5 billion people who never had efficient access to capital markets. Emerging market governments see tokenization as a leapfrog technology that bypasses 50 years of financial infrastructure they never built.</div>
+        <div class="card-p">UAE as the world's most active tokenization sandbox. Latin America using stablecoins for 71% of cross-border payments. The demand is not coming only from Wall Street — it is coming from the 5 billion people who never had efficient access to capital markets. Emerging market governments see tokenization as a leapfrog technology that bypasses 50 years of financial infrastructure they never built.</div>
         <span class="card-tag tag-gold">Global Demand</span>
       </div>
     </div>
@@ -1190,13 +1180,6 @@ const BODY_HTML = `<!-- NAV -->
       <div class="cbdc-desc">Full national rollout 2022. Government incentivized adoption with $16 "wallet bonuses." Designed specifically for the 15% of population without bank accounts.</div>
       <span class="cbdc-status status-live">LIVE — Full Rollout</span>
     </div>
-    <div class="cbdc-card">
-      <div class="cbdc-flag">🇵🇰</div>
-      <div class="cbdc-country">Pakistan</div>
-      <div class="cbdc-name">Digital PKR (Planned)</div>
-      <div class="cbdc-desc">State Bank of Pakistan exploring CBDC framework. MOU with World Liberty Financial (USD1) signed Jan 2026. Pakistan Crypto Council active. Unique: pursuing both sovereign digital currency and USD stablecoin partnerships simultaneously.</div>
-      <span class="cbdc-status status-research">Research + RWA Strategy</span>
-    </div>
   </div>
 </section>
 
@@ -1234,7 +1217,7 @@ const BODY_HTML = `<!-- NAV -->
           <div class="case-stat"><div class="cs-num">AEDZ</div><div class="cs-lbl">Bank-Issued Stablecoin</div></div>
           <div class="case-stat"><div class="cs-num">VARA</div><div class="cs-lbl">Custody Licence</div></div>
         </div>
-        <div class="case-desc">Zand Bank PJSC is the UAE's first fully licensed all-digital bank (CBUAE banking licence June 2022; Fitch BBB+, 2025; chaired by Mohamed Alabbar) — and a useful study in what the tokenized economy actually rests on. Zand holds two regulated roles at once: a CBUAE-licensed commercial bank <em>and</em> a VARA-approved institutional digital-asset custodian (custody licence Dec 2024, keys in onshore UAE HSMs). In November 2025 its subsidiary Zand Trust launched <strong>Zand AED (AEDZ)</strong> — the first bank-issued, AED-backed stablecoin on public blockchains, with tokenization and wallet technology from Taurus. A February 2026 Ripple partnership — RLUSD in Zand custody and AEDZ on the XRP Ledger — is announced but subject to regulatory approvals. The lesson for a national strategy: the entity that matters most is not a crypto startup but a fully regulated bank that can custody digital assets and issue its own regulated money — the trust layer beneath tokenization. <span style="color:var(--text-dim);">Sources: zand.ae newsroom; The National (2022); Taurus. AEDZ's specific public chains are not named by the issuer; the Ripple tie-up is announced, not yet confirmed live.</span></div>
+        <div class="case-desc">Zand Bank PJSC is the UAE's first fully licensed all-digital bank (CBUAE banking licence June 2022; Fitch BBB+, 2025; chaired by Mohamed Alabbar) — and a useful study in what the tokenized economy actually rests on. Zand holds two regulated roles at once: a CBUAE-licensed commercial bank <em>and</em> a VARA-approved institutional digital-asset custodian (custody licence Dec 2024, keys in onshore UAE HSMs). In November 2025 its subsidiary Zand Trust launched <strong>Zand AED (AEDZ)</strong> — the first bank-issued, AED-backed stablecoin on public blockchains, with tokenization and wallet technology from Taurus. A February 2026 Ripple partnership — RLUSD in Zand custody and AEDZ on the XRP Ledger — is announced but subject to regulatory approvals. The lesson: the entity that matters most is not a crypto startup but a fully regulated bank that can custody digital assets and issue its own regulated money — the trust layer beneath tokenization. <span style="color:var(--text-dim);">Sources: zand.ae newsroom; The National (2022); Taurus. AEDZ's specific public chains are not named by the issuer; the Ripple tie-up is announced, not yet confirmed live.</span></div>
       </div>
     </div>
     <div class="case-card">
@@ -1378,20 +1361,6 @@ const BODY_HTML = `<!-- NAV -->
           <div class="case-stat"><div class="cs-num">Provenance</div><div class="cs-lbl">Blockchain</div></div>
         </div>
         <div class="case-desc">Figure Technologies has tokenized $10 billion in home equity lines of credit (HELOCs) and mortgage-backed assets on its proprietary Provenance Blockchain. This is private credit tokenization at unprecedented scale. Figure demonstrates that the financial plumbing works: originate a loan, tokenize it, sell it to investors globally in minutes. The company is now expanding into auto loans, student loans, and commercial real estate credit.</div>
-      </div>
-    </div>
-    <div class="case-card">
-      <div class="case-card-head">
-        <div class="case-logo">Pakistan National Strategy</div>
-        <div class="case-sub">Sovereign RWA & Digital Asset Architecture · 2025–26</div>
-      </div>
-      <div class="case-card-body">
-        <div class="case-stat-row">
-          <div class="case-stat"><div class="cs-num">$2B</div><div class="cs-lbl">Bond Tokenization MOU</div></div>
-          <div class="case-stat"><div class="cs-num">Punjab</div><div class="cs-lbl">DAMAC Agreement</div></div>
-          <div class="case-stat"><div class="cs-num">PVARA</div><div class="cs-lbl">New Regulator</div></div>
-        </div>
-        <div class="case-desc">Pakistan executed a sophisticated multi-partner digital asset strategy: signed MOU with World Liberty Financial (USD1) for DeFi infrastructure; signed Binance MOU to tokenize $2B in sovereign bonds and treasury bills; Punjab province signed DAMAC agreement to tokenize government and commercial assets. Pakistan Crypto Council chairs Bilal Bin Saqib serves dual roles as WLF adviser and PVARA chairman. A $7.2T agricultural economy with 37% workforce in farming presents massive crop tokenization potential.</div>
       </div>
     </div>
     <div class="case-card">
@@ -1752,48 +1721,12 @@ const BODY_HTML = `<!-- NAV -->
 
 <div class="divider"></div>
 
-<!-- ===================== PAKISTAN / EMERGING MARKETS ===================== -->
-<section id="pakistan">
+<!-- ===================== EMERGING MARKETS ===================== -->
+<section id="emerging-markets">
   <div class="sec-tag">Emerging Markets</div>
   <h2 class="sec-h2">Emerging Markets & the <em>New Frontier</em></h2>
   <p class="sec-sub">Tokenization's greatest untapped opportunity is not in New York or London — it is in economies with massive real assets, large unbanked populations, and governments bold enough to move first.</p>
 
-  <div class="country-banner">
-    <div class="country-flag">🇵🇰</div>
-    <div class="country-info">
-      <h3>Pakistan — A National Digital Asset Strategy in Motion</h3>
-      <p>Multiple MOU signings, a new crypto regulator (PVARA), partnerships with Binance, World Liberty Financial, and DAMAC — Pakistan is building one of the world's most ambitious sovereign digital asset architectures. <a href="/pakistan" style="color:var(--gold);">Go deeper: the Pakistan Codex — sovereign custody, governance, AML/CFT, tokenized sukuk →</a></p>
-    </div>
-  </div>
-
-  <div class="two-col">
-    <div>
-      <div class="info-block">
-        <h4>World Liberty Financial MOU (January 2026)</h4>
-        <p>Pakistan's Ministry of Finance signed an MOU with SC Financial Technologies (affiliated with World Liberty Financial). CEO Zach Witkoff — son of US Special Envoy Steve Witkoff — visited Islamabad to sign. Signatories included Pakistan's Finance Minister, State Bank Governor, and SECP Chairman. The deal brings USD1 stablecoin infrastructure and DeFi capabilities to Pakistan.</p>
-      </div>
-      <div class="info-block">
-        <h4>Binance MOU — $2B Sovereign Bond Tokenization</h4>
-        <p>Pakistan signed an MOU with Binance (world's largest crypto exchange) to tokenize up to $2 billion in sovereign bonds, treasury bills, and commodity reserves. Former Binance CEO Changpeng Zhao (CZ) serves as adviser to Pakistan Crypto Council. Binance and HTX received no-objection certificates to operate in Pakistan.</p>
-      </div>
-      <div class="info-block">
-        <h4>DAMAC / Punjab Government Agreement</h4>
-        <p>DAMAC Co-Managing Director Amira Sajwani (CEO of PRYPCO) and delegation visited Islamabad and Lahore. Punjab — Pakistan's agricultural and economic heartland — signed a formal agreement with DAMAC to accelerate tokenization of government and commercial assets. Chief Minister Maryam declared Punjab would be "Pakistan's gateway for foreign direct investment in digital assets."</p>
-      </div>
-    </div>
-    <div>
-      <div class="info-block">
-        <h4>The Agricultural Tokenization Opportunity</h4>
-        <p>Pakistan is among the world's largest producers of wheat, rice, cotton, sugarcane, and mangoes. Agriculture employs 37% of the workforce, contributes 20% of GDP. Smallholder farmers are chronically underfinanced — banks don't accept crops as collateral. Crop tokenization converts physical harvests into digital tokens: farmers gain working capital before harvest; global investors get commodity-backed digital assets. Solar revolution creating 10GW+ of distributed energy — itself tokenizable as carbon credits and energy assets.</p>
-      </div>
-      <div class="info-block">
-        <h4>The Four-Layer National Architecture</h4>
-        <p style="margin-bottom:10px;"><strong>Layer 1:</strong> USD1 / DeFi infrastructure (World Liberty Financial MOU) — digital dollar settlement layer. <strong>Layer 2:</strong> Sovereign bonds and commodity tokenization (Binance MOU) — government debt on-chain. <strong>Layer 3:</strong> Real estate and commercial asset tokenization (DAMAC/Punjab) — private sector assets. <strong>Layer 4:</strong> Agricultural commodity tokenization (crop-backed digital assets) — base economy assets.</p>
-      </div>
-    </div>
-  </div>
-
-  <h3 style="font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:400;margin:40px 0 20px;">Other Emerging Market Opportunities</h3>
   <div class="three-col">
     <div class="card">
       <div class="card-icon">🏙️</div>
@@ -1824,57 +1757,7 @@ const BODY_HTML = `<!-- NAV -->
 <section id="news" style="padding-top:80px;">
   <div class="sec-tag">Curated Intelligence</div>
   <h2 class="sec-h2">Global Tokenization <em>News</em> & Intelligence</h2>
-  <p class="sec-sub">The most important tokenization, digital assets, CBDC, and stablecoin developments from every major jurisdiction — Pakistan first, then the world. Curated by the Digital Czar.</p>
-
-  <!-- PAKISTAN NEWS FIRST -->
-  <div style="display:flex;align-items:center;gap:12px;margin-bottom:24px;">
-    <span style="font-size:28px;">🇵🇰</span>
-    <h3 style="font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:400;color:var(--gold);margin:0;">Pakistan — Digital Assets & Tokenization</h3>
-  </div>
-
-  <div class="news-grid" style="margin-bottom:56px;">
-    <div class="news-card news-featured">
-      <div class="news-meta"><span class="news-tag tag-gold">BREAKING</span><span class="news-date">Feb 2026</span></div>
-      <h4>Virtual Asset Act 2026 Clears Senate Committee — Full Parliament Vote Imminent</h4>
-      <p>Pakistan's Senate Standing Committee approved the Virtual Asset Act 2026, which will convert the temporary Pakistan Virtual Assets Ordinance 2025 into permanent legislation. The bill creates PVARA (Pakistan Virtual Assets Regulatory Authority) as a permanent, independent 11-member federal regulator — including the SBP Governor, SECP Chair, FBR, and FIA. Final approval from both chambers is pending. When passed, crypto mining becomes fully legal under license, digital rupee CBDC integrates with Raast, and a Shariah Advisory framework accommodates Pakistan's Islamic banking system — a unique feature globally. PVARA's three-phase licensing process is already live for exchanges.</p>
-      <div class="news-footer"><span class="news-source">Sources: Dawn, Pakistan News Desk, FAFEN</span></div>
-    </div>
-
-    <div class="news-card">
-      <div class="news-meta"><span class="news-tag tag-green">REGULATORY</span><span class="news-date">Dec 2025</span></div>
-      <h4>Binance & HTX Receive PVARA NOCs — Pakistan's Crypto Market Opens</h4>
-      <p>On December 12, 2025, PVARA issued No Objection Certificates to Binance and HTX, allowing both to establish local entities in Pakistan and begin full license applications. PVARA Chairman Bilal Bin Saqib MBE confirmed these are Phase 1 approvals — not full licenses — but mark the official start of Pakistan's phased crypto licensing process. CZ (Changpeng Zhao) serves as strategic advisor to Pakistan Crypto Council. Pakistan ranks 3rd globally for crypto adoption after India and the US.</p>
-      <div class="news-footer"><span class="news-source">Sources: PVARA, Dawn, Sumsub</span></div>
-    </div>
-
-    <div class="news-card">
-      <div class="news-meta"><span class="news-tag tag-blue">STRATEGY</span><span class="news-date">Jul 2025</span></div>
-      <h4>Pakistan Announces Strategic Bitcoin Reserve & 2,000 MW for Mining/AI</h4>
-      <p>At Bitcoin Vegas 2025, the Pakistan Crypto Council announced Pakistan's first government-backed Strategic Bitcoin Reserve. Prime Minister Shehbaz Sharif simultaneously announced the allocation of 2,000 megawatts of surplus electricity for Bitcoin mining and AI data centers. The IMF raised initial concerns over subsidized tariffs, fiscal risks, and grid strain — consultations are ongoing. Bilal Bin Saqib was elevated to Special Assistant to the PM on Blockchain and Cryptocurrency with the rank of Minister of State.</p>
-      <div class="news-footer"><span class="news-source">Sources: PCC, IMF, Wikipedia</span></div>
-    </div>
-
-    <div class="news-card">
-      <div class="news-meta"><span class="news-tag tag-gold">CBDC</span><span class="news-date">Jul 2025</span></div>
-      <h4>SBP Announces Digital Rupee CBDC Pilot — Integration with Raast</h4>
-      <p>The State Bank of Pakistan announced a pilot for a Central Bank Digital Currency (Digital Rupee) in July 2025. Unlike cryptocurrency, the Digital Rupee will be issued and controlled by the SBP and integrated with Pakistan's Raast instant payment system to improve financial inclusion. The SBP simultaneously maintains that cryptocurrency is not legal tender, even as PVARA moves to license private virtual asset services — creating a two-track system: regulated state digital currency plus licensed private digital assets.</p>
-      <div class="news-footer"><span class="news-source">Sources: SBP, FAFEN, Business Recorder</span></div>
-    </div>
-
-    <div class="news-card">
-      <div class="news-meta"><span class="news-tag tag-red">TOKENIZATION</span><span class="news-date">2025–2026</span></div>
-      <h4>PDAA Mandated to Tokenize National Assets & Government Debt</h4>
-      <p>The Pakistan Digital Asset Authority (PDAA) has been formally tasked with tokenizing national assets and government debt — making Pakistan one of the first developing economies to explicitly mandate sovereign asset tokenization. This includes supporting blockchain-based startups and facilitating electricity monetization via Bitcoin mining. Pakistan's informal crypto sector is already estimated at $25 billion. SECP is developing a framework for Digital Asset Trading Platforms alongside the PVARA licensing regime.</p>
-      <div class="news-footer"><span class="news-source">Sources: Crypto for Innovation, SECP</span></div>
-    </div>
-
-    <div class="news-card">
-      <div class="news-meta"><span class="news-tag tag-blue">TAX</span><span class="news-date">Oct 2025</span></div>
-      <h4>FBR Begins Crypto Taxation Framework Consultations</h4>
-      <p>The Federal Board of Revenue has initiated consultations on Pakistan's first crypto taxation framework. Proposed structure: scheduler-based taxation aligned with existing securities tax law, differentiating trading gains, mining income, staking rewards, and NFT transactions. OECD's Crypto Asset Reporting Framework (CARF) alignment is a key target. Exchanges would withhold tax at disposal and remit to FBR directly, mirroring the capital markets model. Inter-agency coordination between FBR, SBP, SECP, and FIA is identified as critical for success.</p>
-      <div class="news-footer"><span class="news-source">Source: Business Recorder</span></div>
-    </div>
-  </div>
+  <p class="sec-sub">The most important tokenization, digital assets, CBDC, and stablecoin developments from every major jurisdiction. Curated by the Digital Czar.</p>
 
   <!-- UNITED STATES -->
   <div style="display:flex;align-items:center;gap:12px;margin-bottom:24px;">
@@ -1936,7 +1819,7 @@ const BODY_HTML = `<!-- NAV -->
     <div class="news-card">
       <div class="news-meta"><span class="news-tag tag-red">CBDC</span><span class="news-date">2025–2026</span></div>
       <h4>mBridge Processes $55B — BRICS Alternative to SWIFT Accelerates</h4>
-      <p>The mBridge CBDC cross-border platform — involving UAE, China (PBOC), Hong Kong, Thailand, and BIS — has processed $55 billion in transactions as of March 2026, signaling a serious shift toward non-dollar settlement rails. The project began in 2022 and represents the most advanced multi-CBDC cross-border payment system in production. Saudi Arabia advanced its joint ABER project with the UAE. India is building a sovereign-backed stablecoin (Asset Reserve Certificate) targeting 2026. Pakistan's CBDC pilot is integration with the Raast system.</p>
+      <p>The mBridge CBDC cross-border platform — involving UAE, China (PBOC), Hong Kong, Thailand, and BIS — has processed $55 billion in transactions as of March 2026, signaling a serious shift toward non-dollar settlement rails. The project began in 2022 and represents the most advanced multi-CBDC cross-border payment system in production. Saudi Arabia advanced its joint ABER project with the UAE. India is building a sovereign-backed stablecoin (Asset Reserve Certificate) targeting 2026.</p>
       <div class="news-footer"><span class="news-source">Sources: Gulf News, Decentral Network, CryptoTicker</span></div>
     </div>
 
@@ -2150,8 +2033,7 @@ const BODY_HTML = `<!-- NAV -->
           <a href="#case-studies" style="font-size:13px;color:var(--text-muted);text-decoration:none;">Case Studies</a>
           <a href="#players" style="font-size:13px;color:var(--text-muted);text-decoration:none;">Major Players</a>
           <a href="#monetary" style="font-size:13px;color:var(--text-muted);text-decoration:none;">Monetary System</a>
-          <a href="#pakistan" style="font-size:13px;color:var(--text-muted);text-decoration:none;">Emerging Markets</a>
-          <a href="/pakistan" style="font-size:13px;color:var(--gold);text-decoration:none;">Pakistan Codex</a>
+          <a href="#emerging-markets" style="font-size:13px;color:var(--text-muted);text-decoration:none;">Emerging Markets</a>
         </div>
       </div>
       <div>
@@ -2325,11 +2207,6 @@ export default function Home({ news }) {
       <div className={`mobile-nav${menuOpen ? ' open' : ''}`} onClick={() => setMenuOpen(false)}>
         <div className="mobile-nav-label">Navigation</div>
         <a href="#home">Home</a>
-        <div className="mobile-nav-label">Pakistan</div>
-        <a href="/pakistan" className="sub">Pakistan Codex</a>
-        <a href="/pakistan#pk-custody" className="sub">Sovereign Custody</a>
-        <a href="/pakistan#pk-governance" className="sub">Governance &amp; Risk</a>
-        <a href="/pakistan#pk-sukuk" className="sub">Tokenized Sukuk</a>
         <div className="mobile-nav-label">VARA Directory</div>
         <a href="/directory" className="sub">VARA-listed Providers</a>
         <a href="https://www.vara.ae/en/licenses-and-register/public-register/" target="_blank" rel="noopener noreferrer" className="sub">VARA official register ↗</a>
@@ -2352,7 +2229,7 @@ export default function Home({ news }) {
         <a href="#case-studies">Case Studies</a>
         <a href="#players">Major Players</a>
         <a href="#monetary">Monetary System</a>
-        <a href="#pakistan">Emerging Markets</a>
+        <a href="#emerging-markets">Emerging Markets</a>
         <button className="mobile-ask" onClick={() => { setChatOpen(true); setMenuOpen(false); }}>
           {t.ask}
         </button>
@@ -2508,6 +2385,11 @@ export async function getStaticProps() {
   try {
     const p = path.join(process.cwd(), 'data', 'rwa-news.json');
     news = JSON.parse(readFileSync(p, 'utf8'));
+    // Read filter (owner ruling 2026-12-08): an item on a refused subject is never rendered, whatever the file holds.
+    if (Array.isArray(news.items)) {
+      news.items = news.items.filter((it) => allowedSubject(it && it.brief, it && it.why, it && it.url));
+      news.count = news.items.length;
+    }
   } catch (e) {
     // no data file yet — render the empty state honestly
   }

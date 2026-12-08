@@ -2,7 +2,7 @@ import '../styles/globals.css';
 import { useRouter } from 'next/router';
 
 // Pages that carry their own full footer (an HTML template inside the page) — the brand line already lives there.
-const PAGES_WITH_OWN_FOOTER = ['/', '/pakistan'];
+const PAGES_WITH_OWN_FOOTER = ['/'];
 
 export default function App({ Component, pageProps }) {
   const { pathname } = useRouter();

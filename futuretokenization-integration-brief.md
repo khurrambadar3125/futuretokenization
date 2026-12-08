@@ -62,12 +62,12 @@ Six top-level sections + the Czar. Everything maps into one of these.
 | **Home** | yes | Hub of cards + today's headline. Entry point. |
 | **Directory** | yes | The 49 VASPs, filterable by activity. Each firm = its own page. |
 | **Czar** | yes (center) | The AI assistant. Always one tap away. |
-| **News** | yes | Dated updates feed (Pakistan-first, then global). |
+| **News** | yes | Dated updates feed. |
 | **Saved** | yes | User bookmarks (firms, case studies). |
 | **Case Studies** | via Home card | Tier-1 deep dives (PRYPCO, Ctrl Alt/DLD, …). |
 | **Ecosystem Maps** | via Home card | Role-stack + activity-index visuals. |
 | **Learn** | via Home card | Tokenization 101 / concepts. |
-| **MENA Corridor** | via Home card | Dubai hub + Pakistan frontier (the site's angle). |
+| **MENA Corridor** | via Home card | Dubai hub (the site's angle). |
 
 Rule: a screen shows one section's content. Tap a card → go to that section → tap back → return Home. No screen requires more than a short scroll; long content (a case study) paginates or uses in-page anchors, not one endless column.
 
@@ -97,7 +97,7 @@ Map the CURRENT long-scroll content (from the existing site) into the new sectio
 - Existing PRYPCO Mint / DAMAC case study → Case Study A
 - New Ctrl Alt × DLD case study (drafted) → Case Study B
 - Planned: Scintilla/Vesta, Mantra/DAMAC
-- Other case-study-style cards on the existing site (BUIDL, Ondo, Figure, WLF, RealT, Pakistan) → keep as Tier-1 ONLY if they have verifiable metrics; otherwise demote to reference cards. Apply the corpus Part 5 tiering rule.
+- Other case-study-style cards on the existing site (BUIDL, Ondo, Figure, WLF, RealT) → keep as Tier-1 ONLY if they have verifiable metrics; otherwise demote to reference cards. Apply the corpus Part 5 tiering rule.
 
 ### → ECOSYSTEM MAPS
 - The DLD role-stack diagram (built)
@@ -106,13 +106,10 @@ Map the CURRENT long-scroll content (from the existing site) into the new sectio
 
 ### → MENA CORRIDOR
 - UAE/Dubai regulatory content (VARA, the multi-layer system, DFSA Jan 2026 changes)
-- All Pakistan content (PVARA, Binance $2B MOU, WLF MOU, DAMAC/Punjab, PDAA, agri-tokenization) — corpus Part 6
-- The four-layer Pakistan architecture card (strong existing asset — keep)
-- Other emerging markets (Southeast Asia, Africa) as secondary cards
+- Emerging markets (Southeast Asia, Africa) as secondary cards
 
 ### → NEWS
 - The "Global Tokenization News" daily feed
-- Keep the Pakistan-first ordering
 - Each item needs a date + source label
 
 ### → HOME

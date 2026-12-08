@@ -16,6 +16,9 @@
  *  - UNJUDGED IS NOT PUBLISHED: Jev unavailable (no key, off, timed out) or no provider answering →
  *    the run exits non-zero WITHOUT touching data/rwa-news.json (the last judged brief stays up,
  *    carrying its own generated date). Never a silent pass.
+ *  - SUBJECT DENY LIST (owner ruling 2026-12-08, lib/content-deny.mjs): a hard code check, no AI. A feed item on a
+ *    refused subject is dropped before any AI spend, and again on the finished brief before the file is written.
+ *    Never loosened without the owner's word. Tripwires: test/content-deny.test.mjs.
  *  - Zero qualifying items => an honest empty state is written. Never padded.
  *  - --dry-run: judge and print, write nothing (with no provider key: relevance triage only).
  *
@@ -28,6 +31,7 @@
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { makeChain, judge, answerNoul, answerChoice, gate } from '../lib/ai-chain/index.mjs';
 import { jevLedger, spendTotals } from '../lib/ai-chain/ledger.mjs';
+import { allowedSubject } from '../lib/content-deny.mjs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -120,6 +124,16 @@ async function fetchFeed(feed) {
 function keyworded(item) {
   const hay = `${item.title} ${item.desc}`.toLowerCase();
   return KEYWORDS.some(k => hay.includes(k));
+}
+
+/** Subject deny list, step (a): a feed candidate (title, snippet, URL) on a refused subject never reaches Jev or the chain. */
+export function allowCandidate(item) {
+  return allowedSubject(item?.title, item?.desc, item?.url);
+}
+
+/** Subject deny list, step (b): a finished item (brief, why, URL) on a refused subject is never written. */
+export function allowPublished(item) {
+  return allowedSubject(item?.brief, item?.why, item?.url);
 }
 
 function dedupe(items) {
@@ -260,6 +274,9 @@ async function main() {
   let candidates = all
     .filter(it => it.ts === null || it.ts >= cutoff) // keep undated but prefer dated
     .filter(keyworded);
+  const beforeDeny = candidates.length;
+  candidates = candidates.filter(allowCandidate); // subject deny list (a): before any AI spend
+  if (candidates.length !== beforeDeny) console.log(`  subject deny list: ${beforeDeny - candidates.length} candidate(s) dropped before triage`);
   candidates = dedupe(candidates)
     .sort((a, b) => (b.ts || 0) - (a.ts || 0))
     .slice(0, MAX_CANDIDATES);
@@ -296,6 +313,7 @@ async function main() {
           if (g && g.verdict === 'unjudged') throw new Unjudged(`brief ${i} unjudged on retry: ${g.reasons.join('; ')}`);
         }
         if (!g || !g.publishable) { console.log(`    HELD (dropped) · ${c.title.slice(0, 80)} — ${g ? g.reasons.join('; ').slice(0, 200) : 'no draft'}`); continue; }
+        if (!allowPublished({ brief: d.brief, why: d.why, url: c.url })) { console.log('    DENIED (dropped) · brief is on a refused subject'); continue; }
         const ts = c.ts || Date.now();
         const { iso, label } = fmtDate(ts);
         items.push({ brief: d.brief, why: d.why, category: v.category, source: c.source, url: c.url, date: iso, dateLabel: label });
@@ -303,6 +321,8 @@ async function main() {
       }
     }
   }
+
+  items = items.filter(allowPublished); // subject deny list (b): last check on the exact text that is written
 
   const now = new Date();
   const payload = {

@@ -14,7 +14,6 @@ const staticPages = [
   ['/ecosystem', 'weekly', '0.8'],
   ['/investors', 'monthly', '0.7'],
   ['/providers', 'monthly', '0.7'],
-  ['/pakistan', 'monthly', '0.7'],
   ['/privacy.html', 'yearly', '0.2'],
   ['/terms.html', 'yearly', '0.2'],
 ];
