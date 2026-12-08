@@ -1,50 +1,59 @@
 {
-  "generated": "2026-12-07T18:38:15.255Z",
-  "generatedLabel": "07 Dec 2026",
-  "count": 5,
+  "generated": "2026-12-08T17:46:14.670Z",
+  "generatedLabel": "08 Dec 2026",
+  "count": 6,
   "items": [
     {
-      "brief": "NYSE owner ICE taps Circle's USDC for futures collateral",
-      "why": "Stablecoin collateral at a major exchange signals tokenized cash in core trading",
+      "brief": "SEC proposes framework for broker-dealers handling tokenized assets",
+      "why": "Signals regulatory clarity for broker-dealers in tokenized asset markets.",
+      "category": "Tokenization",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
+      "date": "2026-12-08",
+      "dateLabel": "08 Dec 2026"
+    },
+    {
+      "brief": "Ethena to lend USDT against bitcoin, ether and gold; Tether plans investment",
+      "why": "Shows USDT-backed lending for institutions, linking stablecoin issuance to tokenized collateral.",
+      "category": "Stablecoin",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
+      "date": "2026-12-08",
+      "dateLabel": "08 Dec 2026"
+    },
+    {
+      "brief": "Tether to deepen stablecoin and tokenized gold role in DeFi via Ethena",
+      "why": "Expands tokenized gold and stablecoin use in DeFi trading and lending.",
+      "category": "Stablecoin",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment",
+      "date": "2026-12-08",
+      "dateLabel": "08 Dec 2026"
+    },
+    {
+      "brief": "Bluprynt opens Explorer registry for tokenized products",
+      "why": "Adds transparency into what backs tokenized stablecoins and real-world assets.",
+      "category": "Tokenization",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-08-bluprynt-opens-explorer-registry-to-show-what-sits-behind-tokenized-products-451169",
+      "date": "2026-12-08",
+      "dateLabel": "08 Dec 2026"
+    },
+    {
+      "brief": "DBS launches tokenized physical gold from 1 gram",
+      "why": "Bank-issued tokenized gold lowers minimum access to the asset.",
+      "category": "RWA",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-12-08-dbs-tokenized-physical-gold-451224",
+      "date": "2026-12-08",
+      "dateLabel": "08 Dec 2026"
+    },
+    {
+      "brief": "ICE turns to Circle's USDC for futures collateral",
+      "why": "Shows stablecoins gaining use as collateral in traditional derivatives markets.",
       "category": "Stablecoin",
       "source": "CoinDesk",
       "url": "https://www.coindesk.com/markets/2026/12/07/nyse-owner-ice-turns-to-circle-s-usdc-for-futures-collateral-as-wall-street-embraces-longer-hours",
-      "date": "2026-12-07",
-      "dateLabel": "07 Dec 2026"
-    },
-    {
-      "brief": "Three tokenization trends for 2027: trading floors, collateral",
-      "why": "Highlights Wall Street's push to build liquid markets and onboard investors onchain",
-      "category": "Tokenization",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/07/from-wall-street-s-trading-floors-to-collateral-3-tokenization-trends-for-2027",
-      "date": "2026-12-07",
-      "dateLabel": "07 Dec 2026"
-    },
-    {
-      "brief": "DTCC tokenized stocks to get shareholder voting via Broadridge in 2027",
-      "why": "Links blockchain-based shares to rights investors already have, pending approval",
-      "category": "Tokenization",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/07/dtcc-s-tokenized-stocks-are-getting-shareholder-voting-with-broadridge-s-help",
-      "date": "2026-12-07",
-      "dateLabel": "07 Dec 2026"
-    },
-    {
-      "brief": "SBI joins Nasdaq Ventures-led round for tokenized settlement platform Seturion",
-      "why": "Funding backs pan-European settlement against onchain and central bank money",
-      "category": "Tokenization",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877",
-      "date": "2026-12-07",
-      "dateLabel": "07 Dec 2026"
-    },
-    {
-      "brief": "Lloyds launches blockchain wallet for tokenized deposits and money market funds",
-      "why": "Bank wallet enables corporate use of tokenized deposits and money market funds",
-      "category": "RWA",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872",
       "date": "2026-12-07",
       "dateLabel": "07 Dec 2026"
     }
