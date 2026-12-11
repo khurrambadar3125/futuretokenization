@@ -1,11 +1,29 @@
 {
-  "generated": "2026-12-10T22:02:40.689Z",
-  "generatedLabel": "10 Dec 2026",
-  "count": 7,
+  "generated": "2026-12-11T22:58:08.639Z",
+  "generatedLabel": "11 Dec 2026",
+  "count": 6,
   "items": [
     {
-      "brief": "Nasdaq plans 2027 stock trading venue for tokenized shares",
-      "why": "Lets issuers control tokenization of their shares while preserving shareholder rights.",
+      "brief": "Fed's Waller: 'DeFi crypto bros' can't escape need for trust",
+      "why": "Suggests tokenized assets still depend on trust, laws and governance.",
+      "category": "Tokenization",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
+      "date": "2026-12-11",
+      "dateLabel": "11 Dec 2026"
+    },
+    {
+      "brief": "FDIC board approves final GENIUS Act rule for payment stablecoins",
+      "why": "Sets reserve, redemption and deposit-insurance treatment for stablecoin issuers.",
+      "category": "Stablecoin",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
+      "date": "2026-12-11",
+      "dateLabel": "11 Dec 2026"
+    },
+    {
+      "brief": "Nasdaq plans 2027 tokenized stock trading venue",
+      "why": "Companies could control whether and how their shares are tokenized.",
       "category": "Tokenization",
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
@@ -13,29 +31,20 @@
       "dateLabel": "10 Dec 2026"
     },
     {
-      "brief": "NYSE picks Clear Street for tokenized stock trades",
-      "why": "Avalanche-based settlement ledger supports planned onchain stock venue.",
+      "brief": "FDIC GENIUS Act approval leaves Fed as remaining stablecoin regulator",
+      "why": "FDIC joins OCC; Fed approval still awaited for stablecoin oversight.",
+      "category": "Stablecoin",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins",
+      "date": "2026-12-10",
+      "dateLabel": "10 Dec 2026"
+    },
+    {
+      "brief": "NYSE picks Clear Street to handle tokenized stock trades",
+      "why": "Clear Street to settle trades on an Avalanche-based ledger for onchain venue.",
       "category": "Tokenization",
       "source": "CoinDesk",
       "url": "https://www.coindesk.com/tokenization/2026/12/10/nyse-picks-clear-street-to-handle-tokenized-stock-trades-in-race-with-nasdaq",
-      "date": "2026-12-10",
-      "dateLabel": "10 Dec 2026"
-    },
-    {
-      "brief": "NYSE taps Clear Street as clearing broker on Avalanche ledger",
-      "why": "Instant settlement infrastructure for a tokenized stock ATS.",
-      "category": "Tokenization",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180",
-      "date": "2026-12-10",
-      "dateLabel": "10 Dec 2026"
-    },
-    {
-      "brief": "Securitize partners with Finstreet, Hanwha for Middle East, Asia tokenization",
-      "why": "Explores new distribution channels for tokenized investment products.",
-      "category": "Tokenization",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-10-securitize-finstreet-hanwha-tokenization-453201",
       "date": "2026-12-10",
       "dateLabel": "10 Dec 2026"
     },
@@ -45,24 +54,6 @@
       "category": "Tokenization",
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-09",
-      "dateLabel": "09 Dec 2026"
-    },
-    {
-      "brief": "Cboe, Ondo explore tokenized ETFs and US trading venue",
-      "why": "Explores tokenizing listed ETFs and equities for offshore distribution.",
-      "category": "Tokenization",
-      "source": "Ledger Insights",
-      "url": "https://www.ledgerinsights.com/cboe-joins-tokenization-race-with-ondo-eyes-us-trading-venue/",
-      "date": "2026-12-09",
-      "dateLabel": "09 Dec 2026"
-    },
-    {
-      "brief": "Cboe, Ondo weigh US trading venue for tokenized stocks",
-      "why": "Considers bringing US-listed stocks and ETFs onchain for overseas investors.",
-      "category": "Tokenization",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
       "date": "2026-12-09",
       "dateLabel": "09 Dec 2026"
     }
