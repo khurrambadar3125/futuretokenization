@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-11T22:58:08.639Z",
-  "generatedLabel": "11 Dec 2026",
-  "count": 6,
+  "generated": "2026-12-12T21:41:45.819Z",
+  "generatedLabel": "12 Dec 2026",
+  "count": 3,
   "items": [
     {
-      "brief": "Fed's Waller: 'DeFi crypto bros' can't escape need for trust",
-      "why": "Suggests tokenized assets still depend on trust, laws and governance.",
+      "brief": "Fed's Waller says tokenized assets still depend on trust, laws and governance",
+      "why": "Signals regulators tie tokenization to trust and governance requirements",
       "category": "Tokenization",
       "source": "The Block",
       "url": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
@@ -13,8 +13,8 @@
       "dateLabel": "11 Dec 2026"
     },
     {
-      "brief": "FDIC board approves final GENIUS Act rule for payment stablecoins",
-      "why": "Sets reserve, redemption and deposit-insurance treatment for stablecoin issuers.",
+      "brief": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
+      "why": "Sets reserve, redemption and insurance rules for tokenized payment stablecoins",
       "category": "Stablecoin",
       "source": "The Block",
       "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
@@ -22,40 +22,13 @@
       "dateLabel": "11 Dec 2026"
     },
     {
-      "brief": "Nasdaq plans 2027 tokenized stock trading venue",
-      "why": "Companies could control whether and how their shares are tokenized.",
+      "brief": "Nasdaq plans 2027 stock trading venue in tokenization push",
+      "why": "Would let listed companies control whether and how their shares are tokenized",
       "category": "Tokenization",
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
       "date": "2026-12-10",
       "dateLabel": "10 Dec 2026"
-    },
-    {
-      "brief": "FDIC GENIUS Act approval leaves Fed as remaining stablecoin regulator",
-      "why": "FDIC joins OCC; Fed approval still awaited for stablecoin oversight.",
-      "category": "Stablecoin",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins",
-      "date": "2026-12-10",
-      "dateLabel": "10 Dec 2026"
-    },
-    {
-      "brief": "NYSE picks Clear Street to handle tokenized stock trades",
-      "why": "Clear Street to settle trades on an Avalanche-based ledger for onchain venue.",
-      "category": "Tokenization",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tokenization/2026/12/10/nyse-picks-clear-street-to-handle-tokenized-stock-trades-in-race-with-nasdaq",
-      "date": "2026-12-10",
-      "dateLabel": "10 Dec 2026"
-    },
-    {
-      "brief": "Broadridge pilots stock tokenization for employee shareholders",
-      "why": "Tests tokenizing shares without losing ownership or voting rights.",
-      "category": "Tokenization",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-09",
-      "dateLabel": "09 Dec 2026"
     }
   ],
   "feedsOk": [
