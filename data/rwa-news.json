@@ -1,11 +1,29 @@
 {
-  "generated": "2026-12-12T21:41:45.819Z",
-  "generatedLabel": "12 Dec 2026",
-  "count": 3,
+  "generated": "2026-12-13T20:59:40.439Z",
+  "generatedLabel": "13 Dec 2026",
+  "count": 4,
   "items": [
     {
+      "brief": "FT: sanctioned Russian firm A7 swapped Moscow cash for USDT in $10 billion scheme",
+      "why": "Highlights illicit cash-to-stablecoin conversion through Tether's USDT.",
+      "category": "Stablecoin",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
+      "date": "2026-12-13",
+      "dateLabel": "13 Dec 2026"
+    },
+    {
+      "brief": "NYSE picks Clear Street as clearing broker for planned tokenized stock venue",
+      "why": "Shows tokenized equities gaining traditional clearing and settlement infrastructure.",
+      "category": "Tokenization",
+      "source": "Ledger Insights",
+      "url": "https://www.ledgerinsights.com/nyse-tokenized-clearing/",
+      "date": "2026-12-11",
+      "dateLabel": "11 Dec 2026"
+    },
+    {
       "brief": "Fed's Waller says tokenized assets still depend on trust, laws and governance",
-      "why": "Signals regulators tie tokenization to trust and governance requirements",
+      "why": "Regulator signals tokenized assets need trust frameworks, not just DeFi.",
       "category": "Tokenization",
       "source": "The Block",
       "url": "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916",
@@ -13,22 +31,13 @@
       "dateLabel": "11 Dec 2026"
     },
     {
-      "brief": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
-      "why": "Sets reserve, redemption and insurance rules for tokenized payment stablecoins",
+      "brief": "FDIC board approves final GENIUS Act rule for payment stablecoins",
+      "why": "Sets reserve, redemption and insurance treatment rules for stablecoin reserves.",
       "category": "Stablecoin",
       "source": "The Block",
       "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
       "date": "2026-12-11",
       "dateLabel": "11 Dec 2026"
-    },
-    {
-      "brief": "Nasdaq plans 2027 stock trading venue in tokenization push",
-      "why": "Would let listed companies control whether and how their shares are tokenized",
-      "category": "Tokenization",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-10",
-      "dateLabel": "10 Dec 2026"
     }
   ],
   "feedsOk": [
