@@ -1,70 +1,97 @@
 {
-  "generated": "2026-12-15T00:45:57.760Z",
-  "generatedLabel": "15 Dec 2026",
-  "count": 7,
+  "generated": "2026-12-16T01:58:22.381Z",
+  "generatedLabel": "16 Dec 2026",
+  "count": 10,
   "items": [
     {
-      "brief": "US stablecoin application window opens; OCC urges issuers to act quickly",
-      "why": "OCC seeks January deadline for stablecoin oversight, setting compliance pressure on issuers.",
+      "brief": "WisdomTree secures SEC relief for tokenized ETF shares",
+      "why": "Lets ETF issuers offer blockchain-based shares without separate funds.",
+      "category": "RWA",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026"
+    },
+    {
+      "brief": "Banque de France, Euroclear launch tokenized commercial paper platform",
+      "why": "Live issuance of tokenized debt settled in tokenized central bank money.",
+      "category": "RWA",
+      "source": "Ledger Insights",
+      "url": "https://www.ledgerinsights.com/banque-de-france-euroclear-go-live-with-tokenized-commercial-paper-platform/",
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026"
+    },
+    {
+      "brief": "SEC no-action letter opens door for WisdomTree's tokenized 500-company ETF",
+      "why": "Corporation Finance said it would not recommend charges over the ETF.",
+      "category": "RWA",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026"
+    },
+    {
+      "brief": "Bank of England keeps £40 billion cap in final UK stablecoin framework",
+      "why": "Final framework retains issuance cap, reserve and redemption requirements.",
+      "category": "Stablecoin",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026"
+    },
+    {
+      "brief": "RedStone, Securitize test post-quantum signatures for tokenized fund data",
+      "why": "Tests quantum-resistant signatures for Ethereum tokenized fund data.",
+      "category": "RWA",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426",
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026"
+    },
+    {
+      "brief": "Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains",
+      "why": "Real-time NYSE data supports pricing tokenized stocks, ETFs and collateral.",
+      "category": "Tokenization",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390",
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026"
+    },
+    {
+      "brief": "Swissquote signs USDC transfer with NIST post-quantum algorithm",
+      "why": "Live USDC transfer uses NIST SLH-DSA post-quantum signature.",
+      "category": "Stablecoin",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-12-15-swissquote-taurus-post-quantum-usdc-transaction-circle-arc-455362",
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026"
+    },
+    {
+      "brief": "Euroclear and France's central bank launch tokenized commercial paper infrastructure",
+      "why": "Tokenized debt infrastructure with eight issuers expected in first wave",
+      "category": "RWA",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026"
+    },
+    {
+      "brief": "Circle targets March 2027 to make USDC and core product keys quantum-safe",
+      "why": "Signals quantum-safe key plans for USDC, a major token, with agility and compatibility.",
+      "category": "Stablecoin",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418",
+      "date": "2026-12-15",
+      "dateLabel": "15 Dec 2026"
+    },
+    {
+      "brief": "U.S. application window opens for stablecoin issuers; OCC urges action",
+      "why": "OCC seeks January deadline for stablecoin oversight; issuers told to apply.",
       "category": "Stablecoin",
       "source": "CoinDesk",
       "url": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
       "date": "2026-12-14",
       "dateLabel": "14 Dec 2026"
-    },
-    {
-      "brief": "UK Commons committee probes stablecoins, tokenization, digital pound before 2027 regime",
-      "why": "Parliamentary inquiry shapes UK tokenization and stablecoin rules ahead of 2027 regime.",
-      "category": "Stablecoin",
-      "source": "Ledger Insights",
-      "url": "https://www.ledgerinsights.com/uk-commons-committee-to-probe-stablecoins-tokenization-britcoin-ahead-of-2027-regime/",
-      "date": "2026-12-14",
-      "dateLabel": "14 Dec 2026"
-    },
-    {
-      "brief": "Tether froze over 3,800 wallets in 2026, total $7.2B in USDT frozen",
-      "why": "Shows issuer-level freezing power over stablecoin holdings, relevant to token compliance.",
-      "category": "Stablecoin",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309",
-      "date": "2026-12-14",
-      "dateLabel": "14 Dec 2026"
-    },
-    {
-      "brief": "Kraken launches onchain USDC loans backed by bitcoin",
-      "why": "Uses stablecoin USDC for onchain credit, linking tokenized dollars to lending.",
-      "category": "Stablecoin",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-14-crypto-exchange-kraken-onchain-borrow-usdc-loans-bitcoin-455241",
-      "date": "2026-12-14",
-      "dateLabel": "14 Dec 2026"
-    },
-    {
-      "brief": "UK launches inquiry into stablecoins, digital pound and tokenization",
-      "why": "Lawmakers to weigh benefits and risks of digital assets before 2027 rules.",
-      "category": "Stablecoin",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-14",
-      "dateLabel": "14 Dec 2026"
-    },
-    {
-      "brief": "South Korea's Kbank partners with SBI Holdings for stablecoin remittance system",
-      "why": "Stablecoin remittance aims to cut cross-border settlement times and fees.",
-      "category": "Stablecoin",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
-      "date": "2026-12-14",
-      "dateLabel": "14 Dec 2026"
-    },
-    {
-      "brief": "Sanctioned Russian firm A7 swapped Moscow cash for Tether USDT in $10B scheme: FT",
-      "why": "Highlights illicit use of stablecoin USDT, relevant to token risk and monitoring.",
-      "category": "Stablecoin",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059",
-      "date": "2026-12-13",
-      "dateLabel": "13 Dec 2026"
     }
   ],
   "feedsOk": [
