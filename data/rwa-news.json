@@ -1,11 +1,29 @@
 {
-  "generated": "2026-12-16T01:58:22.381Z",
+  "generated": "2026-12-16T16:47:15.145Z",
   "generatedLabel": "16 Dec 2026",
-  "count": 10,
+  "count": 8,
   "items": [
     {
+      "brief": "Securitize tokenized funds can now be used as DeFi collateral on Injective",
+      "why": "Tokenized funds gain DeFi utility as collateral, widening use cases beyond holding.",
+      "category": "RWA",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
+      "date": "2026-12-16",
+      "dateLabel": "16 Dec 2026"
+    },
+    {
+      "brief": "BlackRock expands iShares ETF reach with Coinbase tokenized funds on Base",
+      "why": "Tokenized ETF exposure on-chain broadens blockchain-based asset access for investors.",
+      "category": "RWA",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
+      "date": "2026-12-16",
+      "dateLabel": "16 Dec 2026"
+    },
+    {
       "brief": "WisdomTree secures SEC relief for tokenized ETF shares",
-      "why": "Lets ETF issuers offer blockchain-based shares without separate funds.",
+      "why": "Relief may let issuers offer blockchain-based ETF shares without separate funds.",
       "category": "RWA",
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
@@ -13,17 +31,17 @@
       "dateLabel": "15 Dec 2026"
     },
     {
-      "brief": "Banque de France, Euroclear launch tokenized commercial paper platform",
-      "why": "Live issuance of tokenized debt settled in tokenized central bank money.",
-      "category": "RWA",
-      "source": "Ledger Insights",
-      "url": "https://www.ledgerinsights.com/banque-de-france-euroclear-go-live-with-tokenized-commercial-paper-platform/",
+      "brief": "WisdomTree gets SEC relief that could open ETF market for tokenization",
+      "why": "No-action letter could be a blueprint for blockchain-based ETF shares.",
+      "category": "Tokenization",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
       "date": "2026-12-15",
       "dateLabel": "15 Dec 2026"
     },
     {
-      "brief": "SEC no-action letter opens door for WisdomTree's tokenized 500-company ETF",
-      "why": "Corporation Finance said it would not recommend charges over the ETF.",
+      "brief": "SEC no-action letter enables WisdomTree's tokenized 500-company ETF",
+      "why": "SEC staff said it would not recommend charges against WisdomTree for operating the ETF.",
       "category": "RWA",
       "source": "The Block",
       "url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
@@ -32,7 +50,7 @@
     },
     {
       "brief": "Bank of England keeps £40 billion cap in final UK stablecoin framework",
-      "why": "Final framework retains issuance cap, reserve and redemption requirements.",
+      "why": "Retained issuance cap, reserve and redemption rules shape stablecoin tokenization limits.",
       "category": "Stablecoin",
       "source": "The Block",
       "url": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
@@ -40,56 +58,20 @@
       "dateLabel": "15 Dec 2026"
     },
     {
-      "brief": "RedStone, Securitize test post-quantum signatures for tokenized fund data",
-      "why": "Tests quantum-resistant signatures for Ethereum tokenized fund data.",
-      "category": "RWA",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426",
-      "date": "2026-12-15",
-      "dateLabel": "15 Dec 2026"
-    },
-    {
-      "brief": "Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains",
-      "why": "Real-time NYSE data supports pricing tokenized stocks, ETFs and collateral.",
-      "category": "Tokenization",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390",
-      "date": "2026-12-15",
-      "dateLabel": "15 Dec 2026"
-    },
-    {
-      "brief": "Swissquote signs USDC transfer with NIST post-quantum algorithm",
-      "why": "Live USDC transfer uses NIST SLH-DSA post-quantum signature.",
-      "category": "Stablecoin",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-15-swissquote-taurus-post-quantum-usdc-transaction-circle-arc-455362",
-      "date": "2026-12-15",
-      "dateLabel": "15 Dec 2026"
-    },
-    {
-      "brief": "Euroclear and France's central bank launch tokenized commercial paper infrastructure",
-      "why": "Tokenized debt infrastructure with eight issuers expected in first wave",
-      "category": "RWA",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-15",
-      "dateLabel": "15 Dec 2026"
-    },
-    {
-      "brief": "Circle targets March 2027 to make USDC and core product keys quantum-safe",
-      "why": "Signals quantum-safe key plans for USDC, a major token, with agility and compatibility.",
-      "category": "Stablecoin",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418",
-      "date": "2026-12-15",
-      "dateLabel": "15 Dec 2026"
-    },
-    {
-      "brief": "U.S. application window opens for stablecoin issuers; OCC urges action",
-      "why": "OCC seeks January deadline for stablecoin oversight; issuers told to apply.",
+      "brief": "U.S. stablecoin issuer application window opens; OCC urges rapid action",
+      "why": "OCC oversight deadline pushes issuers to apply quickly for waivers.",
       "category": "Stablecoin",
       "source": "CoinDesk",
       "url": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
+      "date": "2026-12-14",
+      "dateLabel": "14 Dec 2026"
+    },
+    {
+      "brief": "UK launches inquiry into stablecoins, digital pound and tokenization",
+      "why": "Lawmakers assess benefits and risks ahead of new crypto regulations in 2027.",
+      "category": "Stablecoin",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
       "date": "2026-12-14",
       "dateLabel": "14 Dec 2026"
     }
