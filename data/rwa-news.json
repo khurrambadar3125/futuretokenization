@@ -1,11 +1,20 @@
 {
-  "generated": "2026-12-16T16:47:15.145Z",
-  "generatedLabel": "16 Dec 2026",
-  "count": 8,
+  "generated": "2026-12-17T12:30:42.428Z",
+  "generatedLabel": "17 Dec 2026",
+  "count": 5,
   "items": [
     {
-      "brief": "Securitize tokenized funds can now be used as DeFi collateral on Injective",
-      "why": "Tokenized funds gain DeFi utility as collateral, widening use cases beyond holding.",
+      "brief": "Kraken xStocks adds 88 Hong Kong-listed shares, including Tencent, Xiaomi, BYD.",
+      "why": "Tokens track custodied shares without direct stock ownership.",
+      "category": "Tokenization",
+      "source": "Ledger Insights",
+      "url": "https://www.ledgerinsights.com/krakens-xstocks-expands-to-hong-kong-korea-next/",
+      "date": "2026-12-16",
+      "dateLabel": "16 Dec 2026"
+    },
+    {
+      "brief": "Securitize tokenized funds usable as DeFi collateral on Injective.",
+      "why": "Tokenized funds gain on-chain utility as collateral.",
       "category": "RWA",
       "source": "The Block",
       "url": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
@@ -13,8 +22,8 @@
       "dateLabel": "16 Dec 2026"
     },
     {
-      "brief": "BlackRock expands iShares ETF reach with Coinbase tokenized funds on Base",
-      "why": "Tokenized ETF exposure on-chain broadens blockchain-based asset access for investors.",
+      "brief": "BlackRock expands iShares ETF reach with Coinbase tokenized funds on Base.",
+      "why": "Tokenized ETF exposure broadens blockchain-based asset access.",
       "category": "RWA",
       "source": "CoinDesk",
       "url": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
@@ -22,58 +31,22 @@
       "dateLabel": "16 Dec 2026"
     },
     {
-      "brief": "WisdomTree secures SEC relief for tokenized ETF shares",
-      "why": "Relief may let issuers offer blockchain-based ETF shares without separate funds.",
+      "brief": "Ether's slump leaves Tether's USDT as crypto's second-largest token.",
+      "why": "Ether's decline changes token ranking, but no tokenization link in source.",
+      "category": "Stablecoin",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
+      "date": "2026-12-16",
+      "dateLabel": "16 Dec 2026"
+    },
+    {
+      "brief": "WisdomTree secures SEC relief for tokenized ETF shares.",
+      "why": "Relief may enable new trading and settlement channels for US ETFs.",
       "category": "RWA",
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
       "date": "2026-12-15",
       "dateLabel": "15 Dec 2026"
-    },
-    {
-      "brief": "WisdomTree gets SEC relief that could open ETF market for tokenization",
-      "why": "No-action letter could be a blueprint for blockchain-based ETF shares.",
-      "category": "Tokenization",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
-      "date": "2026-12-15",
-      "dateLabel": "15 Dec 2026"
-    },
-    {
-      "brief": "SEC no-action letter enables WisdomTree's tokenized 500-company ETF",
-      "why": "SEC staff said it would not recommend charges against WisdomTree for operating the ETF.",
-      "category": "RWA",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
-      "date": "2026-12-15",
-      "dateLabel": "15 Dec 2026"
-    },
-    {
-      "brief": "Bank of England keeps £40 billion cap in final UK stablecoin framework",
-      "why": "Retained issuance cap, reserve and redemption rules shape stablecoin tokenization limits.",
-      "category": "Stablecoin",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
-      "date": "2026-12-15",
-      "dateLabel": "15 Dec 2026"
-    },
-    {
-      "brief": "U.S. stablecoin issuer application window opens; OCC urges rapid action",
-      "why": "OCC oversight deadline pushes issuers to apply quickly for waivers.",
-      "category": "Stablecoin",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
-      "date": "2026-12-14",
-      "dateLabel": "14 Dec 2026"
-    },
-    {
-      "brief": "UK launches inquiry into stablecoins, digital pound and tokenization",
-      "why": "Lawmakers assess benefits and risks ahead of new crypto regulations in 2027.",
-      "category": "Stablecoin",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-14",
-      "dateLabel": "14 Dec 2026"
     }
   ],
   "feedsOk": [
