@@ -1,52 +1,61 @@
 {
-  "generated": "2026-12-17T12:30:42.428Z",
-  "generatedLabel": "17 Dec 2026",
-  "count": 5,
+  "generated": "2026-12-18T12:05:46.917Z",
+  "generatedLabel": "18 Dec 2026",
+  "count": 6,
   "items": [
     {
-      "brief": "Kraken xStocks adds 88 Hong Kong-listed shares, including Tencent, Xiaomi, BYD.",
-      "why": "Tokens track custodied shares without direct stock ownership.",
-      "category": "Tokenization",
-      "source": "Ledger Insights",
-      "url": "https://www.ledgerinsights.com/krakens-xstocks-expands-to-hong-kong-korea-next/",
-      "date": "2026-12-16",
-      "dateLabel": "16 Dec 2026"
-    },
-    {
-      "brief": "Securitize tokenized funds usable as DeFi collateral on Injective.",
-      "why": "Tokenized funds gain on-chain utility as collateral.",
-      "category": "RWA",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
-      "date": "2026-12-16",
-      "dateLabel": "16 Dec 2026"
-    },
-    {
-      "brief": "BlackRock expands iShares ETF reach with Coinbase tokenized funds on Base.",
-      "why": "Tokenized ETF exposure broadens blockchain-based asset access.",
-      "category": "RWA",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
-      "date": "2026-12-16",
-      "dateLabel": "16 Dec 2026"
-    },
-    {
-      "brief": "Ether's slump leaves Tether's USDT as crypto's second-largest token.",
-      "why": "Ether's decline changes token ranking, but no tokenization link in source.",
+      "brief": "Japan's ruling parties propose easing tax reporting for trust-type stablecoins",
+      "why": "Could enable freer transfer of yen stablecoins between external wallets",
       "category": "Stablecoin",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
-      "date": "2026-12-16",
-      "dateLabel": "16 Dec 2026"
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092",
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026"
     },
     {
-      "brief": "WisdomTree secures SEC relief for tokenized ETF shares.",
-      "why": "Relief may enable new trading and settlement channels for US ETFs.",
+      "brief": "WisdomTree gets SEC staff no-action letter for tokenized ETF",
+      "why": "Would let investors move tokenized ETF shares between brokerages and crypto wallets",
+      "category": "RWA",
+      "source": "DL News",
+      "url": "https://www.dlnews.com/articles/regulation/wisdomtree-gets-sec-staff-no-action-letter-for-tokenized-etf/",
+      "date": "2026-12-17",
+      "dateLabel": "17 Dec 2026"
+    },
+    {
+      "brief": "OCC opens stablecoin licensing under Genius Act",
+      "why": "Sets federal licensing path for stablecoin issuers as Genius Act takes effect",
+      "category": "Stablecoin",
+      "source": "DL News",
+      "url": "https://www.dlnews.com/articles/regulation/occ-opens-stablecoin-licensing-under-genius-act/",
+      "date": "2026-12-17",
+      "dateLabel": "17 Dec 2026"
+    },
+    {
+      "brief": "Kraken parent Payward launches xPO to tokenize private company shares",
+      "why": "1:1 share-backed tokens extend tokenization into private markets",
+      "category": "Tokenization",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937",
+      "date": "2026-12-17",
+      "dateLabel": "17 Dec 2026"
+    },
+    {
+      "brief": "Kraken's parent bets on tokenization for private capital raising without IPO",
+      "why": "Payward's xPO extends tokenized stock business to private companies",
+      "category": "Tokenization",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
+      "date": "2026-12-17",
+      "dateLabel": "17 Dec 2026"
+    },
+    {
+      "brief": "Tokenized stocks see growth fueled by memecoin pairings",
+      "why": "Memecoin pairings reported to help drive tokenized stock trading volumes",
       "category": "RWA",
       "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-15",
-      "dateLabel": "15 Dec 2026"
+      "url": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-17",
+      "dateLabel": "17 Dec 2026"
     }
   ],
   "feedsOk": [
