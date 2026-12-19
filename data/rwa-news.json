@@ -1,11 +1,38 @@
 {
-  "generated": "2026-12-18T12:05:46.917Z",
-  "generatedLabel": "18 Dec 2026",
-  "count": 6,
+  "generated": "2026-12-19T11:35:22.142Z",
+  "generatedLabel": "19 Dec 2026",
+  "count": 9,
   "items": [
     {
-      "brief": "Japan's ruling parties propose easing tax reporting for trust-type stablecoins",
-      "why": "Could enable freer transfer of yen stablecoins between external wallets",
+      "brief": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+      "why": "Expands USDC settlement into traditional asset perpetuals.",
+      "category": "RWA",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026"
+    },
+    {
+      "brief": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+      "why": "Second regulatory relief for tokenized securities this week.",
+      "category": "Tokenization",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026"
+    },
+    {
+      "brief": "Witkoff and Justin Sun clash over World Liberty's USD1 stablecoin",
+      "why": "Dispute highlights risk concerns for USD1, whose supply fell ~51% in two months.",
+      "category": "Stablecoin",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
+      "date": "2026-12-18",
+      "dateLabel": "18 Dec 2026"
+    },
+    {
+      "brief": "Japan ruling parties propose easing tax reporting for trust-type stablecoins",
+      "why": "Could enable freely transferable yen stablecoins between external wallets.",
       "category": "Stablecoin",
       "source": "The Block",
       "url": "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092",
@@ -13,8 +40,17 @@
       "dateLabel": "18 Dec 2026"
     },
     {
+      "brief": "UBS asset management launches fund for stablecoin reserves, plans tokenized shares for 2027",
+      "why": "Adds a major bank to stablecoin reserve funds, with tokenized shares planned.",
+      "category": "Stablecoin",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
+      "date": "2026-12-17",
+      "dateLabel": "17 Dec 2026"
+    },
+    {
       "brief": "WisdomTree gets SEC staff no-action letter for tokenized ETF",
-      "why": "Would let investors move tokenized ETF shares between brokerages and crypto wallets",
+      "why": "Would let shares move between brokerage accounts and approved crypto wallets.",
       "category": "RWA",
       "source": "DL News",
       "url": "https://www.dlnews.com/articles/regulation/wisdomtree-gets-sec-staff-no-action-letter-for-tokenized-etf/",
@@ -23,7 +59,7 @@
     },
     {
       "brief": "OCC opens stablecoin licensing under Genius Act",
-      "why": "Sets federal licensing path for stablecoin issuers as Genius Act takes effect",
+      "why": "Issuers seeking a waiver face a January 15 filing deadline.",
       "category": "Stablecoin",
       "source": "DL News",
       "url": "https://www.dlnews.com/articles/regulation/occ-opens-stablecoin-licensing-under-genius-act/",
@@ -31,17 +67,8 @@
       "dateLabel": "17 Dec 2026"
     },
     {
-      "brief": "Kraken parent Payward launches xPO to tokenize private company shares",
-      "why": "1:1 share-backed tokens extend tokenization into private markets",
-      "category": "Tokenization",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-17-kraken-payward-xpo-tokenized-private-company-shares-455937",
-      "date": "2026-12-17",
-      "dateLabel": "17 Dec 2026"
-    },
-    {
-      "brief": "Kraken's parent bets on tokenization for private capital raising without IPO",
-      "why": "Payward's xPO extends tokenized stock business to private companies",
+      "brief": "Kraken's parent bets on tokenization for private company capital raising",
+      "why": "xPO platform extends tokenized stock business to private markets.",
       "category": "Tokenization",
       "source": "CoinDesk",
       "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
@@ -49,8 +76,8 @@
       "dateLabel": "17 Dec 2026"
     },
     {
-      "brief": "Tokenized stocks see growth fueled by memecoin pairings",
-      "why": "Memecoin pairings reported to help drive tokenized stock trading volumes",
+      "brief": "Tokenized stocks find an unlikely growth engine in memecoins",
+      "why": "Birdeye report cites memecoin pairings fueling tokenized stock trading volumes.",
       "category": "RWA",
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
