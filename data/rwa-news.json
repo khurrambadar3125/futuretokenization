@@ -1,52 +1,43 @@
 {
-  "generated": "2026-12-20T11:43:33.498Z",
-  "generatedLabel": "20 Dec 2026",
-  "count": 5,
+  "generated": "2026-12-21T14:26:32.965Z",
+  "generatedLabel": "21 Dec 2026",
+  "count": 4,
   "items": [
     {
-      "brief": "Tether says it can back USDT further after bitcoin and gold bets revive scrutiny",
-      "why": "Raises questions on reserves backing a major stablecoin, key to tokenized settlement.",
+      "brief": "MoonPay to launch stablecoin-linked Visa debit cards for businesses in January",
+      "why": "Tokenized stablecoins move into card payments rails for business customers.",
+      "category": "Stablecoin",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292",
+      "date": "2026-12-21",
+      "dateLabel": "21 Dec 2026"
+    },
+    {
+      "brief": "Kakao Pay partners with Coinbase on won stablecoin push",
+      "why": "Explores global market access for a won-denominated stablecoin.",
+      "category": "Stablecoin",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
+      "date": "2026-12-21",
+      "dateLabel": "21 Dec 2026"
+    },
+    {
+      "brief": "ONDO falls 14% after Delaware ruling in fight for control of tokenization firm",
+      "why": "Shows governance disputes can move token prices at tokenization firms.",
+      "category": "Tokenization",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+      "date": "2026-12-20",
+      "dateLabel": "20 Dec 2026"
+    },
+    {
+      "brief": "Tether says it can back USDT more after bitcoin, gold bets revive scrutiny",
+      "why": "Renewed questions about USDT's backing underscore stablecoin reserve tokenization.",
       "category": "Stablecoin",
       "source": "CoinDesk",
       "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
       "date": "2026-12-19",
       "dateLabel": "19 Dec 2026"
-    },
-    {
-      "brief": "Binance adds four USDC-settled perpetuals for chip stocks, gold and silver",
-      "why": "Shows USDC-settled perpetuals extending to traditional assets.",
-      "category": "RWA",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
-      "date": "2026-12-18",
-      "dateLabel": "18 Dec 2026"
-    },
-    {
-      "brief": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
-      "why": "Second regulatory relief for tokenized securities this week signals agency openness.",
-      "category": "Tokenization",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-18",
-      "dateLabel": "18 Dec 2026"
-    },
-    {
-      "brief": "Witkoff and Justin Sun clash over World Liberty's USD1 stablecoin",
-      "why": "Dispute and falling USD1 supply raise stablecoin trust issues for tokenized markets.",
-      "category": "Stablecoin",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
-      "date": "2026-12-18",
-      "dateLabel": "18 Dec 2026"
-    },
-    {
-      "brief": "Japan's ruling parties propose easing tax reporting for trust-type stablecoins",
-      "why": "Easing reporting could enable open onchain circulation of yen stablecoins.",
-      "category": "Stablecoin",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092",
-      "date": "2026-12-18",
-      "dateLabel": "18 Dec 2026"
     }
   ],
   "feedsOk": [
