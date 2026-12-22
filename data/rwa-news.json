@@ -1,20 +1,20 @@
 {
-  "generated": "2026-12-21T14:26:32.965Z",
-  "generatedLabel": "21 Dec 2026",
-  "count": 4,
+  "generated": "2026-12-22T13:36:39.865Z",
+  "generatedLabel": "22 Dec 2026",
+  "count": 3,
   "items": [
     {
-      "brief": "MoonPay to launch stablecoin-linked Visa debit cards for businesses in January",
-      "why": "Tokenized stablecoins move into card payments rails for business customers.",
-      "category": "Stablecoin",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292",
-      "date": "2026-12-21",
-      "dateLabel": "21 Dec 2026"
+      "brief": "VanEck launches tokenized money market fund for fintechs and stablecoin firms",
+      "why": "Shows asset managers issuing fund shares on Ethereum for stablecoin backing",
+      "category": "RWA",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
+      "date": "2026-12-22",
+      "dateLabel": "22 Dec 2026"
     },
     {
       "brief": "Kakao Pay partners with Coinbase on won stablecoin push",
-      "why": "Explores global market access for a won-denominated stablecoin.",
+      "why": "Major payments firm collaborating to expand a won stablecoin's global access",
       "category": "Stablecoin",
       "source": "The Block",
       "url": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
@@ -22,22 +22,13 @@
       "dateLabel": "21 Dec 2026"
     },
     {
-      "brief": "ONDO falls 14% after Delaware ruling in fight for control of tokenization firm",
-      "why": "Shows governance disputes can move token prices at tokenization firms.",
+      "brief": "ONDO drops 14% after Delaware ruling in fight for control of tokenization firm",
+      "why": "Token price fell as market reacted to court ruling over control of the tokenization firm",
       "category": "Tokenization",
       "source": "The Block",
       "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
       "date": "2026-12-20",
       "dateLabel": "20 Dec 2026"
-    },
-    {
-      "brief": "Tether says it can back USDT more after bitcoin, gold bets revive scrutiny",
-      "why": "Renewed questions about USDT's backing underscore stablecoin reserve tokenization.",
-      "category": "Stablecoin",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
-      "date": "2026-12-19",
-      "dateLabel": "19 Dec 2026"
     }
   ],
   "feedsOk": [
