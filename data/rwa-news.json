@@ -1,11 +1,20 @@
 {
-  "generated": "2026-12-23T13:12:56.773Z",
-  "generatedLabel": "23 Dec 2026",
-  "count": 6,
+  "generated": "2026-12-24T13:22:17.622Z",
+  "generatedLabel": "24 Dec 2026",
+  "count": 4,
   "items": [
     {
+      "brief": "ECB paper argues tokenized deposits are deposits, but some EU supervisors disagree",
+      "why": "Clarifying whether tokenized deposits count as deposits, stablecoins, or e-money tokens matters for regulation.",
+      "category": "Stablecoin",
+      "source": "Ledger Insights",
+      "url": "https://www.ledgerinsights.com/ecb-paper-argues-tokenized-deposits-are-deposits-but-some-eu-supervisors-are-not-so-sure/",
+      "date": "2026-12-23",
+      "dateLabel": "23 Dec 2026"
+    },
+    {
       "brief": "French working group proposes Paris as tokenized stock hub by 2030",
-      "why": "Proposal calls for EU harmonized legal recognition of tokenized securities and onchain shareholder rights.",
+      "why": "Proposal seeks EU harmonized legal recognition of tokenized securities and onchain shareholder rights.",
       "category": "Tokenization",
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
@@ -13,8 +22,8 @@
       "dateLabel": "23 Dec 2026"
     },
     {
-      "brief": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-      "why": "Signals issuer-eligible reserve products as new US reserve requirements approach.",
+      "brief": "VanEck launches money market fund for stablecoin reserves ahead of GENIUS Act rollout",
+      "why": "Signals issuer demand for reserve assets eligible under new US reserve rules.",
       "category": "Stablecoin",
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
@@ -22,40 +31,13 @@
       "dateLabel": "22 Dec 2026"
     },
     {
-      "brief": "Hazel Network for tokenized deposits goes into production, open to US banks",
-      "why": "Tokenized deposits move between member banks on Ethereum mainnet, converting to stablecoins externally.",
-      "category": "Tokenization",
-      "source": "Ledger Insights",
-      "url": "https://www.ledgerinsights.com/hazel-network-for-tokenized-deposits-goes-into-production/",
-      "date": "2026-12-22",
-      "dateLabel": "22 Dec 2026"
-    },
-    {
-      "brief": "Kraken parent names Abra, Virgo as first firms on its tokenization platform",
+      "brief": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
       "why": "Payward targets over $1 billion across three token offerings planned for January.",
       "category": "Tokenization",
       "source": "CoinDesk",
       "url": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
       "date": "2026-12-22",
       "dateLabel": "22 Dec 2026"
-    },
-    {
-      "brief": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
-      "why": "Fund would issue shares on Ethereum via Superstate for managing assets backing digital dollars.",
-      "category": "RWA",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
-      "date": "2026-12-22",
-      "dateLabel": "22 Dec 2026"
-    },
-    {
-      "brief": "Kakao Pay partners with Coinbase on won stablecoin push",
-      "why": "Companies plan to collaborate and expand the stablecoin's global market access.",
-      "category": "Stablecoin",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
-      "date": "2026-12-21",
-      "dateLabel": "21 Dec 2026"
     }
   ],
   "feedsOk": [
