@@ -1,43 +1,52 @@
 {
-  "generated": "2026-12-24T13:22:17.622Z",
-  "generatedLabel": "24 Dec 2026",
-  "count": 4,
+  "generated": "2026-12-25T13:11:13.973Z",
+  "generatedLabel": "25 Dec 2026",
+  "count": 5,
   "items": [
     {
-      "brief": "ECB paper argues tokenized deposits are deposits, but some EU supervisors disagree",
-      "why": "Clarifying whether tokenized deposits count as deposits, stablecoins, or e-money tokens matters for regulation.",
-      "category": "Stablecoin",
-      "source": "Ledger Insights",
-      "url": "https://www.ledgerinsights.com/ecb-paper-argues-tokenized-deposits-are-deposits-but-some-eu-supervisors-are-not-so-sure/",
-      "date": "2026-12-23",
-      "dateLabel": "23 Dec 2026"
+      "brief": "Asia's tokenization push gains momentum in 2026, with Singapore and Hong Kong leading.",
+      "why": "Signals growing regional effort to tokenize real-world assets and build supporting infrastructure.",
+      "category": "RWA",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
+      "date": "2026-12-25",
+      "dateLabel": "25 Dec 2026"
     },
     {
-      "brief": "French working group proposes Paris as tokenized stock hub by 2030",
-      "why": "Proposal seeks EU harmonized legal recognition of tokenized securities and onchain shareholder rights.",
+      "brief": "SEC staff opened a path for the same security to exist as traditional share and token.",
+      "why": "Enables tokenized and traditional shares in one ETF, with investors able to switch between formats.",
+      "category": "RWA",
+      "source": "The Block",
+      "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+      "date": "2026-12-24",
+      "dateLabel": "24 Dec 2026"
+    },
+    {
+      "brief": "SEC repeals trade-through rule, says tokenized stock may not match Nasdaq or NYSE prices",
+      "why": "Clears a path for tokenized equity trading but raises questions on whether it can match exchange prices",
+      "category": "Tokenization",
+      "source": "Ledger Insights",
+      "url": "https://www.ledgerinsights.com/sec-repeals-trade-through-rule-admits-tokenized-stock-may-not-match-the-nasdaq-or-nyse-price/",
+      "date": "2026-12-24",
+      "dateLabel": "24 Dec 2026"
+    },
+    {
+      "brief": "Asia's crypto regulation enters new mature phase in 2026 with stablecoins center stage.",
+      "why": "Regulatory progress in major Asian markets may pave way for broader institutional adoption.",
+      "category": "Stablecoin",
+      "source": "The Block",
+      "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+      "date": "2026-12-24",
+      "dateLabel": "24 Dec 2026"
+    },
+    {
+      "brief": "French working group wants Paris to become a tokenized stock hub by 2030.",
+      "why": "Proposal seeks EU harmonization on tokenized securities and onchain shareholder rights.",
       "category": "Tokenization",
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
       "date": "2026-12-23",
       "dateLabel": "23 Dec 2026"
-    },
-    {
-      "brief": "VanEck launches money market fund for stablecoin reserves ahead of GENIUS Act rollout",
-      "why": "Signals issuer demand for reserve assets eligible under new US reserve rules.",
-      "category": "Stablecoin",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-22",
-      "dateLabel": "22 Dec 2026"
-    },
-    {
-      "brief": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
-      "why": "Payward targets over $1 billion across three token offerings planned for January.",
-      "category": "Tokenization",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
-      "date": "2026-12-22",
-      "dateLabel": "22 Dec 2026"
     }
   ],
   "feedsOk": [
