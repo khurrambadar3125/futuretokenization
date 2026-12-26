@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-25T13:11:13.973Z",
-  "generatedLabel": "25 Dec 2026",
-  "count": 5,
+  "generated": "2026-12-26T12:33:27.684Z",
+  "generatedLabel": "26 Dec 2026",
+  "count": 4,
   "items": [
     {
-      "brief": "Asia's tokenization push gains momentum in 2026, with Singapore and Hong Kong leading.",
-      "why": "Signals growing regional effort to tokenize real-world assets and build supporting infrastructure.",
+      "brief": "Singapore and Hong Kong led Asia's 2026 push to tokenize real-world assets and build infrastructure.",
+      "why": "Shows regional momentum and infrastructure buildout for real-world asset tokenization.",
       "category": "RWA",
       "source": "The Block",
       "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
@@ -13,8 +13,8 @@
       "dateLabel": "25 Dec 2026"
     },
     {
-      "brief": "SEC staff opened a path for the same security to exist as traditional share and token.",
-      "why": "Enables tokenized and traditional shares in one ETF, with investors able to switch between formats.",
+      "brief": "SEC opened path for a security to exist as both a traditional share and a token.",
+      "why": "Dual-format securities could let investors switch between tokenized and traditional shares.",
       "category": "RWA",
       "source": "The Block",
       "url": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
@@ -22,8 +22,8 @@
       "dateLabel": "24 Dec 2026"
     },
     {
-      "brief": "SEC repeals trade-through rule, says tokenized stock may not match Nasdaq or NYSE prices",
-      "why": "Clears a path for tokenized equity trading but raises questions on whether it can match exchange prices",
+      "brief": "SEC repealed the trade through rule, effective in June, and addressed tokenized stock pricing.",
+      "why": "Repeal may affect how tokenized stock prices relate to exchange quotes.",
       "category": "Tokenization",
       "source": "Ledger Insights",
       "url": "https://www.ledgerinsights.com/sec-repeals-trade-through-rule-admits-tokenized-stock-may-not-match-the-nasdaq-or-nyse-price/",
@@ -31,22 +31,13 @@
       "dateLabel": "24 Dec 2026"
     },
     {
-      "brief": "Asia's crypto regulation enters new mature phase in 2026 with stablecoins center stage.",
-      "why": "Regulatory progress in major Asian markets may pave way for broader institutional adoption.",
+      "brief": "Asia's crypto regulation enters a new phase of maturity in 2026 as stablecoins take center stage.",
+      "why": "Regulatory progress in Asian markets may enable broader institutional adoption.",
       "category": "Stablecoin",
       "source": "The Block",
       "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
       "date": "2026-12-24",
       "dateLabel": "24 Dec 2026"
-    },
-    {
-      "brief": "French working group wants Paris to become a tokenized stock hub by 2030.",
-      "why": "Proposal seeks EU harmonization on tokenized securities and onchain shareholder rights.",
-      "category": "Tokenization",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
-      "date": "2026-12-23",
-      "dateLabel": "23 Dec 2026"
     }
   ],
   "feedsOk": [
