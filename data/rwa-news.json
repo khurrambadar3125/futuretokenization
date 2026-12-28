@@ -1,25 +1,16 @@
 {
-  "generated": "2026-12-27T12:46:12.250Z",
-  "generatedLabel": "27 Dec 2026",
-  "count": 2,
+  "generated": "2026-12-28T15:44:03.557Z",
+  "generatedLabel": "28 Dec 2026",
+  "count": 1,
   "items": [
     {
-      "brief": "US regulators advanced stablecoin, custody and trading rules in 2026; wider reform uncertain after power shift",
-      "why": "Signals how US rulemaking shapes the compliance baseline for tokenized assets.",
+      "brief": "US crypto regulation: year in review and 2027 stakes",
+      "why": "Regulatory shifts affect rules for stablecoins, custody and trading.",
       "category": "Stablecoin",
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
       "date": "2026-12-26",
       "dateLabel": "26 Dec 2026"
-    },
-    {
-      "brief": "Asia's tokenization push gained momentum in 2026, with Singapore and Hong Kong leading the way",
-      "why": "Shows regional progress in tokenizing real-world assets and building supporting infrastructure.",
-      "category": "RWA",
-      "source": "The Block",
-      "url": "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761",
-      "date": "2026-12-25",
-      "dateLabel": "25 Dec 2026"
     }
   ],
   "feedsOk": [
