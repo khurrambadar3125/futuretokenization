@@ -1,11 +1,29 @@
 {
-  "generated": "2026-12-29T14:39:34.408Z",
-  "generatedLabel": "29 Dec 2026",
-  "count": 3,
+  "generated": "2026-12-30T13:46:09.992Z",
+  "generatedLabel": "30 Dec 2026",
+  "count": 4,
   "items": [
     {
-      "brief": "USDT's share of crypto market cap stays above 9% for 27 straight days.",
-      "why": "Stablecoin dominance affects market structure and BTC tokenization.",
+      "brief": "Crypto's Wall Street ties in 2027: tokenized assets, institutional Bitcoin, prediction markets",
+      "why": "Tokenized financial assets cited among trends that may shape crypto adoption in 2027",
+      "category": "Tokenization",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-30",
+      "dateLabel": "30 Dec 2026"
+    },
+    {
+      "brief": "Kraken co-CEO: stablecoins are changing Wall Street's view of blockchains",
+      "why": "Signals shifting institutional stance on public chains, relevant to tokenized asset standards.",
+      "category": "Stablecoin",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
+      "date": "2026-12-29",
+      "dateLabel": "29 Dec 2026"
+    },
+    {
+      "brief": "USDT's crypto market share holds above historical 9% ceiling for 27 straight days",
+      "why": "Stablecoin dominance streak is called a bad sign for bitcoin's rebound",
       "category": "Stablecoin",
       "source": "CoinDesk",
       "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
@@ -13,17 +31,8 @@
       "dateLabel": "29 Dec 2026"
     },
     {
-      "brief": "SEC proposal may bring crypto and tokenized assets to brokerage accounts.",
-      "why": "Opens new distribution channels and competition for tokenized investments.",
-      "category": "Tokenization",
-      "source": "CoinDesk",
-      "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
-      "date": "2026-12-28",
-      "dateLabel": "28 Dec 2026"
-    },
-    {
-      "brief": "UK clarifies 0.5% transfer tax for tokenized fund transfers.",
-      "why": "Tax clarity affects tokenized fund transfer treatment under existing relief.",
+      "brief": "UK clarifies when 0.5% transfer tax applies to tokenized funds",
+      "why": "HMRC expects standard tokenized fund transfers to qualify for existing tax relief",
       "category": "RWA",
       "source": "Cointelegraph",
       "url": "https://cointelegraph.com/news/uk-tokenized-fund-tax-rules-05-transfer-tax?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
