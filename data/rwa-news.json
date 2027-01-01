@@ -1,23 +1,41 @@
 {
-  "generated": "2026-12-31T13:58:57.862Z",
-  "generatedLabel": "31 Dec 2026",
-  "count": 2,
+  "generated": "2027-01-01T14:37:39.469Z",
+  "generatedLabel": "01 Jan 2027",
+  "count": 4,
   "items": [
     {
-      "brief": "New York says new stablecoin regime meets GENIUS Act standards",
-      "why": "State certifying stablecoin issuer guidance as compliant with the upcoming federal law.",
-      "category": "Stablecoin",
+      "brief": "Crypto's center of gravity moves to New York as Wall Street embraces tokenization",
+      "why": "Institutional focus is shifting toward regulated tokenization hubs.",
+      "category": "Tokenization",
       "source": "CoinDesk",
-      "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
+      "url": "https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york",
+      "date": "2026-12-31",
+      "dateLabel": "31 Dec 2026"
+    },
+    {
+      "brief": "DTCC Digital Assets piece examines how collateral mobility could transform markets",
+      "why": "Highlights collateral mobility as an extension of tokenization.",
+      "category": "Tokenization",
+      "source": "Ledger Insights",
+      "url": "https://www.ledgerinsights.com/beyond-tokenization-how-collateral-mobility-could-transform-financial-markets/",
+      "date": "2026-12-31",
+      "dateLabel": "31 Dec 2026"
+    },
+    {
+      "brief": "Three ways crypto could deepen Wall Street ties in 2027",
+      "why": "Highlights tokenized financial assets as a trend shaping crypto adoption in 2027.",
+      "category": "Tokenization",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
       "date": "2026-12-30",
       "dateLabel": "30 Dec 2026"
     },
     {
-      "brief": "Three ways crypto could deepen its ties with Wall Street in 2027",
-      "why": "Tokenized financial assets cited among trends shaping crypto adoption in 2027.",
-      "category": "Tokenization",
-      "source": "Cointelegraph",
-      "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss_tag_tokenization&utm_campaign=rss_partner_inbound",
+      "brief": "South Korea blocks Naver's $11.3B takeover of Upbit's parent",
+      "why": "Regulator cites control over the emerging won stablecoin market.",
+      "category": "Stablecoin",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent",
       "date": "2026-12-30",
       "dateLabel": "30 Dec 2026"
     }
